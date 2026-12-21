@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="CM_Polyclinic_OLTP"
+  DTS:DTSID="{64DE23AD-E02F-4D56-9F2E-F7A160FE773A}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=PIECEDEC\LOCALHOST;User ID=sa;Initial Catalog=Polyclinic_OLTP;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Polyclinic_ETL-{64DE23AD-E02F-4D56-9F2E-F7A160FE773A}PIECEDEC\LOCALHOST.Polyclinic_OLTP.sa;Auto Translate=False;">
+      <DTS:Password
+        DTS:Name="Password"
+        Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAwTVpLj2CB060AWY+z8zsBQAAAAACAAAAAAAQZgAAAAEAACAAAABn3nff5H2gRw4gT331fO/HpZIsLF71VdiD7D5qWP4EMQAAAAAOgAAAAAIAACAAAAAvYtjkakxhhBJsb5BLfbTn0zhD8pBLI1+6Aff+jSigP3AAAAAo66KMWAlx0EU1ozAN5ATeIAIuor0ScjOO1DTxbp+UQtwqu7x7/lFC041KPHvdO7au+h6+/4M7ivwcfKq4BLV/ImFxu8gTLB7V5OIoQuRln93Lg4HbUqj/hCbmzMMR4gGrCCTk3IotRmY1wwjWmJn5QAAAAM0SuiQGN1WbNKAudcWJuJTlbRLGXwHtwQRCWZJGbuyTLjNQpurJGi6Lz6Rwagcjql2M2xJ4JlqYCvxOoZGVGTc=</DTS:Password>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
