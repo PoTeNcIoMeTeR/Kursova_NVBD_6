@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37710.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "Polyclinic_ETL", "Polyclinic_ETL\Polyclinic_ETL.dtproj", "{F08FCFA1-5A86-BED3-F639-91FC09A821CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F08FCFA1-5A86-BED3-F639-91FC09A821CB}.Development|Default.ActiveCfg = Development
+		{F08FCFA1-5A86-BED3-F639-91FC09A821CB}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {94E5EFD3-85A5-475B-8DFD-6757537534EB}
+	EndGlobalSection
+EndGlobal
