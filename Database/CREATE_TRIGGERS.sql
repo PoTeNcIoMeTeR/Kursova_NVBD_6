@@ -32,6 +32,11 @@ AFTER INSERT, UPDATE
 AS
 BEGIN
     SET NOCOUNT ON;
+IF EXISTS (SELECT 1 FROM deleted)
+   AND NOT (UPDATE(MedicineID) OR UPDATE(DiagnosisID) OR UPDATE(PrescribedDate))
+BEGIN
+    RETURN;
+END;
 
     -- Перевірка, що дата призначення не передує даті встановлення діагнозу
     IF EXISTS (
