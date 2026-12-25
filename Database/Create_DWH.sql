@@ -211,8 +211,8 @@ GO
 
 INSERT INTO dbo.ETL_Watermark (TableName, LastLoadedID)
 VALUES
-    (N'Fact_Diagnoses', 0),
-    (N'Fact_Prescriptions', 0);
+    (N'Fact_Diagnoses', -1),
+    (N'Fact_Prescriptions', -1);
 GO
 
 CREATE TABLE dbo.ETL_ExecutionLog (
