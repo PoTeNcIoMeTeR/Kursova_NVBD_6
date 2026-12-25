@@ -1,0 +1,3 @@
+﻿MedicineID;MedicineName;ActiveSubstance;PharmacologicalGroup;Form;Manufacturer;UnitPrice;RequiresPrescription
+9003;Магнікор;Acetylsalicylic acid;Антиагреганти;Таблетки;Київський вітамінний завод;112.40;0
+9004;Тестовий Помилковий Препарат;TestSubstance;Тестова група;Таблетки;ТестФарм;-25.00;0
