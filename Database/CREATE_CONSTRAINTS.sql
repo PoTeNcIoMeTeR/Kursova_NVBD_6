@@ -156,7 +156,7 @@ GO
 CREATE NONCLUSTERED INDEX IX_Diagnoses_ActiveStatus
     ON dbo.Diagnoses (PatientID, DiseaseID)
     INCLUDE (DiagnosisDate)
-    WHERE Status = N'Активний';
+    WHERE Status IN (N'Активний', N'На контролі');
 GO
 
 CREATE NONCLUSTERED INDEX IX_Prescriptions_DiagnosisID
