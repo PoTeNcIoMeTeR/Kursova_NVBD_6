@@ -42,11 +42,17 @@ ORDER BY CaseCount DESC;
 -- Контрольна перевірка відсутності абсолютних протипоказань у призначеннях (очікується 0)
 SELECT COUNT(*) AS AbsoluteContraindicationViolations
 FROM dbo.Prescriptions pr
-INNER JOIN dbo.Diagnoses d ON d.DiagnosisID = pr.DiagnosisID
+INNER JOIN dbo.Diagnoses curDiag ON curDiag.DiagnosisID = pr.DiagnosisID
+INNER JOIN dbo.Diagnoses patDiag ON patDiag.PatientID = curDiag.PatientID
+INNER JOIN dbo.Diseases dis      ON dis.DiseaseID = patDiag.DiseaseID
 INNER JOIN dbo.Contraindications c
-    ON c.MedicineID = pr.MedicineID AND c.DiseaseID = d.DiseaseID
-WHERE c.SeverityType = N'Абсолютне';
-GO
+    ON c.MedicineID = pr.MedicineID AND c.DiseaseID = patDiag.DiseaseID
+WHERE c.SeverityType = N'Абсолютне'
+  AND (
+      patDiag.DiagnosisID = curDiag.DiagnosisID
+      OR patDiag.Status IN (N'Активний', N'На контролі')
+      OR dis.IsChronic = 1
+  );
 
 /* Тестування продуктивності запитів (з увімкненою статистикою IO та часу) */
 SET STATISTICS IO ON;
