@@ -53,15 +53,28 @@ OLTP-база даних предметної області "Полікліні
 ```text
 Kursova_NVBD_Variant_06/
 ├── README.md
-├── Documentation/
-│   
+├── Documentation/                    # Проектна документація та діаграми
 ├── Database/
 │   ├── CREATE_DATABASE.sql           # Створення та налаштування БД Polyclinic_OLTP
 │   ├── CREATE_TABLES.sql             # Створення 8 таблиць у 3НФ
 │   ├── CREATE_CONSTRAINTS.sql        # Зовнішні ключі, UNIQUE, CHECK та індекси
 │   ├── CREATE_TRIGGERS.sql           # Тригери міжтабличних бізнес-правил
 │   └── CREATE_PROCEDURES.sql         # Користувацькі функції та збережені процедури
-├── DataGeneration/                   # Скрипти генерації 500 000+ записів (Етап 2)
-├── SSIS_Projects/                    # Проекти та пакети ETL (Етап 3)
-├── SSAS_Projects/                    # OLAP-куб та виміри (Етап 4)
-└── SSRS_Projects/                    # Аналітичні звіти .rdl (Етап 5)
+├── DataGeneration/                   # Скрипти генерації 500 000+ записів 
+├── SSIS_Projects/                    # Проекти та пакети ETL 
+├── SSAS_Projects/                    # OLAP-куб та виміри 
+│   ├── Polyclinic_OLAP.sln           # Файл solution Visual Studio
+│   └── Polyclinic_OLAP/
+│       ├── Polyclinic_OLAP.dwproj    # Файл проєкту SSAS
+│       ├── Polyclinic_OLAP.database  # Конфігурація бази SSAS
+│       ├── Polyclinic DWH.ds         # Джерело даних (Data Source)
+│       ├── Polyclinic DWH.dsv        # Представлення джерела даних (DSV)
+│       ├── Polyclinic Cube.cube      # Багатовимірний куб
+│       ├── Polyclinic Cube.partitions # Партиції куба
+│       ├── Dim Clinical Status.dim   # Вимір клінічних статусів
+│       ├── Dim Date.dim              # Вимір часу/дат
+│       ├── Dim Disease.dim           # Вимір захворювань
+│       ├── Dim Doctor.dim            # Вимір лікарів
+│       ├── Dim Medicine.dim          # Вимір препаратів
+│       └── Dim Patient.dim           # Вимір пацієнтів
+└── SSRS_Projects/                    # Аналітичні звіти 
