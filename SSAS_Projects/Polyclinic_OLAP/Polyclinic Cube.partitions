@@ -1,0 +1,1654 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="8a562226-d4e1-481a-866c-4df831126783" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Polyclinic Cube</ID>
+  <MeasureGroups>
+    <MeasureGroup>
+      <ID>Fact Diagnoses</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="0ca96d1b-72e3-48ed-be14-c49355d7b440">
+          <ID>Fact Diagnoses</ID>
+          <Name>Fact_Diagnoses_2016_2020</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="QueryBinding" dwd:design-time-name="3bc52009-3616-4b48-8746-f7f7e2492978">
+            <DataSourceID>Polyclinic DWH</DataSourceID>
+            <QueryDefinition>SELECT [dbo].[Fact_Diagnoses].[FactDiagnosisID],[dbo].[Fact_Diagnoses].[DiagnosisID],[dbo].[Fact_Diagnoses].[DiagnosisDateKey],[dbo].[Fact_Diagnoses].[RecoveryDateKey],[dbo].[Fact_Diagnoses].[PatientKey],[dbo].[Fact_Diagnoses].[DoctorKey],[dbo].[Fact_Diagnoses].[DiseaseKey],[dbo].[Fact_Diagnoses].[StatusKey],[dbo].[Fact_Diagnoses].[PatientAgeAtDiagnosis],[dbo].[Fact_Diagnoses].[TreatmentDays],[dbo].[Fact_Diagnoses].[IsRecovered],[dbo].[Fact_Diagnoses].[IsImproved],[dbo].[Fact_Diagnoses].[IsHospitalized],[dbo].[Fact_Diagnoses].[DiagnosisCount]
+  FROM [dbo].[Fact_Diagnoses]
+		WHERE DiagnosisDateKey &lt;= 20201231</QueryDefinition>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+          <EstimatedRows>142845</EstimatedRows>
+          <AggregationDesignID>AggDesign_Diagnoses</AggregationDesignID>
+        </Partition>
+        <Partition dwd:design-time-name="2e8f9a30-f3ca-4f84-bce0-77943f318c10">
+          <ID>Fact_Diagnoses_2021_2023</ID>
+          <Name>Fact_Diagnoses_2021_2023</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="QueryBinding" dwd:design-time-name="bc3c6169-e7ed-4a39-b5b1-55d66e7d5731">
+            <DataSourceID>Polyclinic DWH</DataSourceID>
+            <QueryDefinition>SELECT [dbo].[Fact_Diagnoses].[FactDiagnosisID],[dbo].[Fact_Diagnoses].[DiagnosisID],[dbo].[Fact_Diagnoses].[DiagnosisDateKey],[dbo].[Fact_Diagnoses].[RecoveryDateKey],[dbo].[Fact_Diagnoses].[PatientKey],[dbo].[Fact_Diagnoses].[DoctorKey],[dbo].[Fact_Diagnoses].[DiseaseKey],[dbo].[Fact_Diagnoses].[StatusKey],[dbo].[Fact_Diagnoses].[PatientAgeAtDiagnosis],[dbo].[Fact_Diagnoses].[TreatmentDays],[dbo].[Fact_Diagnoses].[IsRecovered],[dbo].[Fact_Diagnoses].[IsImproved],[dbo].[Fact_Diagnoses].[IsHospitalized],[dbo].[Fact_Diagnoses].[DiagnosisCount]
+  FROM [dbo].[Fact_Diagnoses]
+		WHERE DiagnosisDateKey BETWEEN 20210101 AND 20231231</QueryDefinition>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+          <AggregationDesignID>AggDesign_Diagnoses</AggregationDesignID>
+        </Partition>
+        <Partition dwd:design-time-name="3f31fb1f-1b5d-4e76-8f88-b71cfa4fbae5">
+          <ID>Fact_Diagnoses_2024_2026</ID>
+          <Name>Fact_Diagnoses_2024_2026</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="QueryBinding" dwd:design-time-name="5e9c1401-ed3c-4008-86ad-44087527d2a4">
+            <DataSourceID>Polyclinic DWH</DataSourceID>
+            <QueryDefinition>SELECT [dbo].[Fact_Diagnoses].[FactDiagnosisID],[dbo].[Fact_Diagnoses].[DiagnosisID],[dbo].[Fact_Diagnoses].[DiagnosisDateKey],[dbo].[Fact_Diagnoses].[RecoveryDateKey],[dbo].[Fact_Diagnoses].[PatientKey],[dbo].[Fact_Diagnoses].[DoctorKey],[dbo].[Fact_Diagnoses].[DiseaseKey],[dbo].[Fact_Diagnoses].[StatusKey],[dbo].[Fact_Diagnoses].[PatientAgeAtDiagnosis],[dbo].[Fact_Diagnoses].[TreatmentDays],[dbo].[Fact_Diagnoses].[IsRecovered],[dbo].[Fact_Diagnoses].[IsImproved],[dbo].[Fact_Diagnoses].[IsHospitalized],[dbo].[Fact_Diagnoses].[DiagnosisCount]
+  FROM [dbo].[Fact_Diagnoses]
+		WHERE DiagnosisDateKey &gt;= 20240101</QueryDefinition>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+          <AggregationDesignID>AggDesign_Diagnoses</AggregationDesignID>
+        </Partition>
+      </Partitions>
+      <AggregationDesigns>
+        <AggregationDesign>
+          <ID>AggDesign_Diagnoses</ID>
+          <Name>AggDesign_Diagnoses</Name>
+          <CreatedTimestamp>2026-12-26T11:03:03.566667Z</CreatedTimestamp>
+          <LastSchemaUpdate>2026-12-26T11:03:03.566667Z</LastSchemaUpdate>
+          <EstimatedRows>142845</EstimatedRows>
+          <Dimensions>
+            <Dimension>
+              <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Status Key</AttributeID>
+                  <EstimatedCount>19</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Diagnosis Type</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Status</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Closed Case</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Date Key</AttributeID>
+                  <EstimatedCount>6575</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Full Date</AttributeID>
+                  <EstimatedCount>6575</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Year Number</AttributeID>
+                  <EstimatedCount>19</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Quarter Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Month Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Month Name</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Day Of Month</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Day Of Week Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Day Of Week Name</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Week Of Year</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Season</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Weekend</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Holiday</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Year Quarter</AttributeID>
+                  <EstimatedCount>73</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Month Year</AttributeID>
+                  <EstimatedCount>217</EstimatedCount>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Dim Disease</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Disease Key</AttributeID>
+                  <EstimatedCount>1000</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>ICD10 Code</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Disease Name</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Disease Category</AttributeID>
+                  <EstimatedCount>13</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Severity Level</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Chronic</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Recovery Date</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Date Key</AttributeID>
+                  <EstimatedCount>6575</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Full Date</AttributeID>
+                  <EstimatedCount>6575</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Year Number</AttributeID>
+                  <EstimatedCount>19</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Quarter Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Month Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Month Name</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Day Of Month</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Day Of Week Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Day Of Week Name</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Week Of Year</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Season</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Weekend</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Holiday</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Year Quarter</AttributeID>
+                  <EstimatedCount>73</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Month Year</AttributeID>
+                  <EstimatedCount>217</EstimatedCount>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Dim Doctor</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Doctor Key</AttributeID>
+                  <EstimatedCount>500</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Doctor ID</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>License Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Specialization Name</AttributeID>
+                  <EstimatedCount>20</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Department Name</AttributeID>
+                  <EstimatedCount>20</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Qualification Category</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Office Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Hire Date</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Active</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Valid From</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Valid To</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Current</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Dim Patient</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Patient Key</AttributeID>
+                  <EstimatedCount>100000</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Medical Card Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Gender</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Blood Group</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Age Years</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Age Group</AttributeID>
+                  <EstimatedCount>4</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Registration Date</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+          </Dimensions>
+          <Aggregations>
+            <Aggregation>
+              <ID>Aggregation 0</ID>
+              <Name>Aggregation 0</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Recovery Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Specialization Name</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 1</ID>
+              <Name>Aggregation 1</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Recovery Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Month Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 2</ID>
+              <Name>Aggregation 2</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Disease Category</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Recovery Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Specialization Name</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 3</ID>
+              <Name>Aggregation 3</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Month Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Recovery Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 4</ID>
+              <Name>Aggregation 4</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Status Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Disease Category</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Recovery Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 5</ID>
+              <Name>Aggregation 5</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Status Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Number</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Recovery Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 6</ID>
+              <Name>Aggregation 6</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Number</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Recovery Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Number</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 7</ID>
+              <Name>Aggregation 7</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Status Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Recovery Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Number</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 8</ID>
+              <Name>Aggregation 8</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Status Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Recovery Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Specialization Name</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 9</ID>
+              <Name>Aggregation 9</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Number</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Recovery Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Specialization Name</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation a</ID>
+              <Name>Aggregation a</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Recovery Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Number</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Specialization Name</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation b</ID>
+              <Name>Aggregation b</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Disease Category</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Recovery Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Quarter</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation c</ID>
+              <Name>Aggregation c</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Recovery Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Doctor Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation d</ID>
+              <Name>Aggregation d</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Quarter</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Disease Category</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Recovery Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation e</ID>
+              <Name>Aggregation e</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Number</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Disease Category</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Recovery Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+          </Aggregations>
+        </AggregationDesign>
+      </AggregationDesigns>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Fact Prescriptions</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="a0c15ed3-695c-45ff-b959-1ec040827b96">
+          <ID>Fact Prescriptions</ID>
+          <Name>Fact Prescriptions</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="325983a5-5d36-492b-b4f3-d0d51e25efc7">
+            <DataSourceViewID>Polyclinic DWH</DataSourceViewID>
+            <TableID>dbo_Fact_Prescriptions</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+          <EstimatedRows>1199988</EstimatedRows>
+          <AggregationDesignID>AggDesign_Prescriorions</AggregationDesignID>
+        </Partition>
+      </Partitions>
+      <AggregationDesigns>
+        <AggregationDesign>
+          <ID>AggDesign_Prescriorions</ID>
+          <Name>AggDesign_Prescriorions</Name>
+          <CreatedTimestamp>2026-12-26T11:08:32.043333Z</CreatedTimestamp>
+          <LastSchemaUpdate>2026-12-26T11:08:32.043333Z</LastSchemaUpdate>
+          <EstimatedRows>1199988</EstimatedRows>
+          <Dimensions>
+            <Dimension>
+              <CubeDimensionID>Dim Medicine</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Medicine Key</AttributeID>
+                  <EstimatedCount>1503</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Active Substance</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Pharmacological Group</AttributeID>
+                  <EstimatedCount>25</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Form</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Manufacturer</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Unit Price</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Price Category</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Requires Prescription</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Dim Patient</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Patient Key</AttributeID>
+                  <EstimatedCount>100000</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Medical Card Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Gender</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Blood Group</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Age Years</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Age Group</AttributeID>
+                  <EstimatedCount>4</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Registration Date</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Dim Date</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Date Key</AttributeID>
+                  <EstimatedCount>6575</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Full Date</AttributeID>
+                  <EstimatedCount>6575</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Year Number</AttributeID>
+                  <EstimatedCount>19</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Quarter Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Month Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Month Name</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Day Of Month</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Day Of Week Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Day Of Week Name</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Week Of Year</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Season</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Weekend</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Holiday</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Year Quarter</AttributeID>
+                  <EstimatedCount>73</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Month Year</AttributeID>
+                  <EstimatedCount>217</EstimatedCount>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Dim Doctor</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Doctor Key</AttributeID>
+                  <EstimatedCount>500</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Doctor ID</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>License Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Specialization Name</AttributeID>
+                  <EstimatedCount>20</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Department Name</AttributeID>
+                  <EstimatedCount>20</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Qualification Category</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Office Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Hire Date</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Active</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Valid From</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Valid To</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Current</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Dim Disease</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Disease Key</AttributeID>
+                  <EstimatedCount>1000</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>ICD10 Code</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Disease Name</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Disease Category</AttributeID>
+                  <EstimatedCount>13</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Severity Level</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Chronic</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+          </Dimensions>
+          <Aggregations>
+            <Aggregation>
+              <ID>Aggregation 0</ID>
+              <Name>Aggregation 0</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Month Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 1</ID>
+              <Name>Aggregation 1</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Specialization Name</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Disease Category</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 2</ID>
+              <Name>Aggregation 2</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Pharmacological Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Disease Category</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 3</ID>
+              <Name>Aggregation 3</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Pharmacological Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Number</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 4</ID>
+              <Name>Aggregation 4</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Quarter</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Disease Category</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 5</ID>
+              <Name>Aggregation 5</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Doctor Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 6</ID>
+              <Name>Aggregation 6</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Pharmacological Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Specialization Name</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 7</ID>
+              <Name>Aggregation 7</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Disease Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 8</ID>
+              <Name>Aggregation 8</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Pharmacological Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Month Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 9</ID>
+              <Name>Aggregation 9</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation a</ID>
+              <Name>Aggregation a</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Month Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Disease Category</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation b</ID>
+              <Name>Aggregation b</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Quarter</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Specialization Name</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation c</ID>
+              <Name>Aggregation c</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Medicine Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Age Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation d</ID>
+              <Name>Aggregation d</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Month Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Specialization Name</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation e</ID>
+              <Name>Aggregation e</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Number</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Specialization Name</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Disease Category</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation f</ID>
+              <Name>Aggregation f</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Pharmacological Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Number</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Disease Category</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 10</ID>
+              <Name>Aggregation 10</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Doctor Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Disease Category</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 11</ID>
+              <Name>Aggregation 11</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Medicine</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Pharmacological Group</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Patient</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Doctor</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Specialization Name</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Disease</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Disease Category</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+          </Aggregations>
+        </AggregationDesign>
+      </AggregationDesigns>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Fact Diagnoses 1</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="2cabf80d-844a-4d52-93dc-3c70d54a7388">
+          <ID>Fact Diagnoses</ID>
+          <Name>Fact Diagnoses</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="493fd97b-4c91-4769-aeea-10fed4651e75">
+            <DataSourceViewID>Polyclinic DWH</DataSourceViewID>
+            <TableID>dbo_Fact_Diagnoses</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+  </MeasureGroups>
+</Cube>

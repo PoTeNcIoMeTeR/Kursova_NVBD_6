@@ -1,0 +1,311 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="09725fd2-466d-42a3-adb2-ed6f9d5f7d76" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Medicine</ID>
+  <Name>Dim Medicine</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2551" scrolltop="-5927" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="9271" y="16320" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01cc00009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Medicine" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="4128" height="4466" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00002010000072110000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Medicine" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-2551</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-5927</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ARDiagramLayout</Name>
+      <Value>
+        <DiagramLayout ZoomPercent="100" ViewPortX="0" ViewPortY="0" xmlns="">
+          <Shapes NodeWidth="190">
+            <Shape Id="Medicine Key" Expanded="false">
+              <Attributes>
+                <Attribute Id="Medicine Key" />
+                <Attribute Id="Active Substance" />
+                <Attribute Id="Form" />
+                <Attribute Id="Manufacturer" />
+                <Attribute Id="Requires Prescription" />
+                <Attribute Id="Unit Price" />
+              </Attributes>
+              <Position x="20" y="20" />
+            </Shape>
+            <Shape Id="Price Category" Expanded="false">
+              <Attributes>
+                <Attribute Id="Price Category" />
+              </Attributes>
+              <Position x="262" y="20" />
+            </Shape>
+            <Shape Id="Pharmacological Group" Expanded="false">
+              <Attributes>
+                <Attribute Id="Pharmacological Group" />
+              </Attributes>
+              <Position x="262" y="69" />
+            </Shape>
+          </Shapes>
+        </DiagramLayout>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="a0bebbd0-c9ad-4f5d-a21c-9f432b10bf52">
+    <DataSourceViewID>Polyclinic DWH</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="c5b52e05-16b4-4a83-86b7-280ad3914875">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="b4d0790f-c31d-4832-b414-182b1acd1c40">
+      <ID>Medicine Key</ID>
+      <Name>Medicine Key</Name>
+      <Usage>Key</Usage>
+      <EstimatedCount>1503</EstimatedCount>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="78264dd0-269d-4d31-995b-e36adf9bce3a">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="8567d2e9-6abe-4feb-9c96-140ef7c8adaa">
+            <TableID>dbo_Dim_Medicine</TableID>
+            <ColumnID>MedicineKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="b67a9dd2-51d4-4db5-9250-1b7b5d121d50">
+        <DataType>WChar</DataType>
+        <DataSize>150</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="c3c1afbb-758e-4c61-8a51-4ab6bd6fe5be">
+          <TableID>dbo_Dim_Medicine</TableID>
+          <ColumnID>MedicineName</ColumnID>
+        </Source>
+      </NameColumn>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="aad3d23d-b897-40fe-b5af-a9a59528993f">
+          <AttributeID>Active Substance</AttributeID>
+          <Name>Active Substance</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="79444e72-e2db-4294-a808-bfd815e9f4f9">
+          <AttributeID>Pharmacological Group</AttributeID>
+          <Name>Pharmacological Group</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="8d90159b-8ed4-4fbe-8494-ffe04ffe87a6">
+          <AttributeID>Form</AttributeID>
+          <Name>Form</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="65890695-a7be-4302-8499-7b2445a20d62">
+          <AttributeID>Manufacturer</AttributeID>
+          <Name>Manufacturer</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e2ecd385-ef0c-4422-ba29-7c40868ae20f">
+          <AttributeID>Unit Price</AttributeID>
+          <Name>Unit Price</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="d7d5f9ae-0b39-48cc-9d15-b2f1c88ab1ff">
+          <AttributeID>Price Category</AttributeID>
+          <Name>Price Category</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="c252955b-0be9-407d-8753-9b1f74d1c5b2">
+          <AttributeID>Requires Prescription</AttributeID>
+          <Name>Requires Prescription</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="01a17e39-1e92-4415-966f-1e62ff0db864">
+      <ID>Active Substance</ID>
+      <Name>Active Substance</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2c3404eb-61cc-4cd2-b389-03fa6f7dfe4b">
+          <DataType>WChar</DataType>
+          <DataSize>150</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a43c5a4d-0937-4bd6-9138-8ca10d91e68e">
+            <TableID>dbo_Dim_Medicine</TableID>
+            <ColumnID>ActiveSubstance</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3a1c3362-78da-49ce-994d-09a6c6bbc1d3">
+      <ID>Pharmacological Group</ID>
+      <Name>Pharmacological Group</Name>
+      <EstimatedCount>25</EstimatedCount>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="767dbb0b-85f8-4a4b-a489-70ddf0b2a0bf">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4a6afec7-8e47-4252-83a6-9f82743acda6">
+            <TableID>dbo_Dim_Medicine</TableID>
+            <ColumnID>PharmacologicalGroup</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="076a965e-216e-48b9-b384-4ee7ab50c620">
+      <ID>Form</ID>
+      <Name>Form</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ea1807a3-29c6-4fdb-84fe-38f1b96f9abd">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2aaef445-4d3f-4629-957e-addb0c4928c0">
+            <TableID>dbo_Dim_Medicine</TableID>
+            <ColumnID>Form</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="876ea9f1-cfb3-4ec5-8ac8-d0b993efb90f">
+      <ID>Manufacturer</ID>
+      <Name>Manufacturer</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="635153f2-475c-4b0d-9a4b-cbbee6350a90">
+          <DataType>WChar</DataType>
+          <DataSize>120</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="61308f3c-91bc-43ce-9d61-edc8213ea442">
+            <TableID>dbo_Dim_Medicine</TableID>
+            <ColumnID>Manufacturer</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d2156e3b-5791-400a-be24-993b9dd98f6b">
+      <ID>Unit Price</ID>
+      <Name>Unit Price</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="8f02b12d-34cf-4e0d-b0f4-a82ce030fa7d">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="62b2edb8-d34a-4ffa-8007-1ee6d4ff29cc">
+            <TableID>dbo_Dim_Medicine</TableID>
+            <ColumnID>UnitPrice</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="756e9130-e07f-4ecb-a70c-329a45001f42">
+      <ID>Price Category</ID>
+      <Name>Price Category</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d1832e9b-7529-4369-add1-b64afef4eaec">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="91e47445-7fcf-4c37-9ff5-9ee92a2918ff">
+            <TableID>dbo_Dim_Medicine</TableID>
+            <ColumnID>PriceCategory</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="e37a2ac1-65ed-457b-a01b-7e0186424cd1">
+      <ID>Requires Prescription</ID>
+      <Name>Requires Prescription</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="dd818489-a3f9-46ed-8884-d3db72fce6b8">
+          <DataType>Boolean</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2e0e2641-5900-435a-a399-b56b80f2ce94">
+            <TableID>dbo_Dim_Medicine</TableID>
+            <ColumnID>RequiresPrescription</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="cf6bef67-103d-4f8e-bcf7-4180efeb0674">
+      <ID>Hierarchy</ID>
+      <Name>Medicine Hierarchy</Name>
+      <Levels>
+        <Level dwd:design-time-name="46f3c7f0-654c-4f0f-9b13-6ce943df85ad">
+          <ID>Pharmacological Group</ID>
+          <Name>Pharmacological Group</Name>
+          <SourceAttributeID>Pharmacological Group</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="fadc517e-ea6f-4f3d-ab9e-2e6d4c13b931">
+          <ID>Price Category</ID>
+          <Name>Price Category</Name>
+          <SourceAttributeID>Price Category</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="7bf7da36-3b14-44ea-8be3-69623da2164e">
+          <ID>Medicine Key</ID>
+          <Name>Medicine Key</Name>
+          <SourceAttributeID>Medicine Key</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

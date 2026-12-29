@@ -1,0 +1,2082 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="95def482-01f6-4a2f-a628-3b6f9fd2e81f" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Polyclinic Cube</ID>
+  <Name>Polyclinic Cube</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="20" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-9235" scrolltop="4018" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="65" x="25337" y="16320" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01cc00009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Medicine" left="15518" top="18748" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="4128" height="4466" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00002010000072110000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Medicine" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Fact_Prescriptions" left="12314" top="12455" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="3662" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00004e0e000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Fact_Prescriptions" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Fact_Diagnoses" left="-729" top="6665" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="4128" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00002010000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Fact_Diagnoses" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Disease" left="9260" top="20311" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="3366" height="3747" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000260d0000a30e0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Disease" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Patient" left="6190" top="14350" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="3789" height="4466" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000cd0e000072110000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Patient" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_ClinicalStatus" left="433" top="18233" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="3302" height="2667" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000e60c00006b0a0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_ClinicalStatus" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Date" left="18371" top="4788" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="3747" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000a30e000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Date" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Doctor" left="9526" top="5674" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="3937" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000610f000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Doctor" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="14395" top="17155" logicalid="9" controlid="9" masterid="0" hint1="0" hint2="0" width="1423" height="4226" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactPresc_Medicine]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="2" sourceattachpoint="20" destattachpoint="9" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="15518" y="20981" />
+              <point x="14695" y="20981" />
+              <point x="14695" y="17455" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="9679" top="14534" logicalid="10" controlid="10" masterid="0" hint1="0" hint2="0" width="2935" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactPresc_Patient]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="2" sourceattachpoint="15" destattachpoint="22" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="9979" y="14933" />
+              <point x="11309" y="14933" />
+              <point x="11309" y="14955" />
+              <point x="12314" y="14955" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="14945" top="9289" logicalid="11" controlid="11" masterid="0" hint1="0" hint2="0" width="5699" height="3466" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactPresc_Date]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="7" destid="2" sourceattachpoint="7" destattachpoint="10" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="20244" y="9788" />
+              <point x="20244" y="10188" />
+              <point x="15245" y="10188" />
+              <point x="15245" y="12455" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="11095" top="10175" logicalid="12" controlid="12" masterid="0" hint1="0" hint2="0" width="1519" height="2880" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactPresc_Doctor]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="8" destid="2" sourceattachpoint="7" destattachpoint="14" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="11494" y="10674" />
+              <point x="11494" y="12755" />
+              <point x="12314" y="12755" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="12326" top="17155" logicalid="13" controlid="13" masterid="0" hint1="0" hint2="0" width="1019" height="3779" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactPresc_Disease]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="2" sourceattachpoint="11" destattachpoint="3" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="12626" y="20534" />
+              <point x="13026" y="20534" />
+              <point x="13026" y="19389" />
+              <point x="13045" y="19389" />
+              <point x="13045" y="17455" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="485" top="11365" logicalid="14" controlid="14" masterid="0" hint1="0" hint2="0" width="899" height="7368" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactDiagnoses_Status]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="3" sourceattachpoint="0" destattachpoint="5" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="984" y="18233" />
+              <point x="984" y="14949" />
+              <point x="785" y="14949" />
+              <point x="785" y="11665" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3099" top="6889" logicalid="15" controlid="15" masterid="0" hint1="0" hint2="0" width="15572" height="926" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactDiagnoses_DiagDate]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="7" destid="3" sourceattachpoint="22" destattachpoint="17" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="18371" y="7288" />
+              <point x="10885" y="7288" />
+              <point x="10885" y="7515" />
+              <point x="3399" y="7515" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3099" top="9965" logicalid="16" controlid="16" masterid="0" hint1="0" hint2="0" width="6461" height="13169" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactDiagnoses_Disease]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="3" sourceattachpoint="18" destattachpoint="27" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="9260" y="22734" />
+              <point x="6885" y="22734" />
+              <point x="6885" y="10265" />
+              <point x="3399" y="10265" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3099" top="6339" logicalid="17" controlid="17" masterid="0" hint1="0" hint2="0" width="15572" height="926" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactDiagnoses_RecDate]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="7" destid="3" sourceattachpoint="20" destattachpoint="15" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="18371" y="6738" />
+              <point x="10885" y="6738" />
+              <point x="10885" y="6965" />
+              <point x="3399" y="6965" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3099" top="7775" logicalid="18" controlid="18" masterid="0" hint1="0" hint2="0" width="6727" height="1690" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactDiagnoses_Doctor]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="8" destid="3" sourceattachpoint="22" destattachpoint="23" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="9526" y="8174" />
+              <point x="6837" y="8174" />
+              <point x="6837" y="9165" />
+              <point x="3399" y="9165" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3099" top="9415" logicalid="19" controlid="19" masterid="0" hint1="0" hint2="0" width="3391" height="8118" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactDiagnoses_Patient]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="3" sourceattachpoint="22" destattachpoint="25" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6190" y="17133" />
+              <point x="5348" y="17133" />
+              <point x="5348" y="9715" />
+              <point x="3399" y="9715" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-9235</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>4018</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>-729</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>4788</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>65</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="a2fb71ac-d701-4b37-b55d-57800c361fed">
+      <ID>Dim Clinical Status</ID>
+      <Name>Dim Clinical Status</Name>
+      <DimensionID>Dim Clinical Status</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="8b3dc597-2af6-4544-a61e-8ae6358ece34">
+          <AttributeID>Status Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="16e726b7-cd77-48b6-a71f-4da73e77e143">
+          <AttributeID>Diagnosis Type</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="db49b071-2324-4142-9a01-922642da1776">
+          <AttributeID>Status</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="88160d65-1266-421d-b23f-79110f82faaa">
+          <AttributeID>Is Closed Case</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="17172f5a-1961-4d09-bde9-a4cd3394a4a1">
+      <ID>Diagnosis Date</ID>
+      <Name>Diagnosis Date</Name>
+      <DimensionID>Dim Date</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="4ecba6a5-7b5d-4df4-aace-a9e354bd7841">
+          <AttributeID>Date Key</AttributeID>
+          <AggregationUsage>None</AggregationUsage>
+        </Attribute>
+        <Attribute dwd:design-time-name="b7493417-e3c3-48d5-ba83-d63e58145976">
+          <AttributeID>Full Date</AttributeID>
+          <AggregationUsage>None</AggregationUsage>
+        </Attribute>
+        <Attribute dwd:design-time-name="f8b8ca35-d9a1-4871-9a9b-e3ae1784ed3d">
+          <AttributeID>Year Number</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="78780dc9-5055-4699-88d4-509e614e2ed5">
+          <AttributeID>Quarter Number</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5ac37ee7-ce7b-4fdc-9cbf-7b82603de93f">
+          <AttributeID>Month Number</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d3c84868-db93-4215-bd07-f4c0458738cf">
+          <AttributeID>Month Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="272846d0-b996-4bdd-841a-8f4558db7af3">
+          <AttributeID>Day Of Month</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b8ceb248-e867-43e2-9453-3c0269e32153">
+          <AttributeID>Day Of Week Number</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5c79f7cf-f71f-49fd-bead-e8deb22dd631">
+          <AttributeID>Day Of Week Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6fa3f75f-5e91-46d8-9be4-a893c4e5eca0">
+          <AttributeID>Week Of Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f7175e37-0433-4868-b35a-8037d1d8e944">
+          <AttributeID>Season</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="005c2fba-a083-4c67-a4f4-ddd197ec20a7">
+          <AttributeID>Is Weekend</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ec630725-5a7c-46e9-a91a-e5f2107f5990">
+          <AttributeID>Is Holiday</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="fce7fdee-7133-4a00-9316-a733981cb163">
+          <AttributeID>Year Quarter</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="51597a33-16f0-4e14-9e7f-5772569ee41f">
+          <AttributeID>Month Year</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="3430b2b3-64d3-4cae-9e3e-b9b6d9fe75ca">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="5e8afdd2-58cb-4013-a08f-8f34f01daee6">
+      <ID>Dim Disease</ID>
+      <Name>Dim Disease</Name>
+      <DimensionID>Dim Disease</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="4396a3bd-3551-4bef-834f-e0a52f34b416">
+          <AttributeID>Disease Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d1ee881e-755d-4eac-963d-32a678344eee">
+          <AttributeID>ICD10 Code</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b9f1f73d-f0f3-46a0-91d1-275ceefc6bac">
+          <AttributeID>Disease Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c512d5f8-674b-4340-a2dd-03084ff319ef">
+          <AttributeID>Disease Category</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d38b02f9-8304-417a-8396-20ea754c665c">
+          <AttributeID>Severity Level</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5e0c3e42-d4ca-400d-ad05-4c91e1186bec">
+          <AttributeID>Is Chronic</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="29e58575-ac5a-4ca8-8939-b8d1911547fa">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="d8e91053-8bdc-4dcf-b54c-73780aa9b553">
+      <ID>Recovery Date</ID>
+      <Name>Recovery Date</Name>
+      <DimensionID>Dim Date</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="d30d4e53-3668-45be-8913-faa379edf4ad">
+          <AttributeID>Date Key</AttributeID>
+          <AggregationUsage>None</AggregationUsage>
+        </Attribute>
+        <Attribute dwd:design-time-name="83cfd3bf-067f-444c-b907-9b7b3a18469b">
+          <AttributeID>Full Date</AttributeID>
+          <AggregationUsage>None</AggregationUsage>
+        </Attribute>
+        <Attribute dwd:design-time-name="4bff4400-8c8f-4294-9ece-6b0875ba90bc">
+          <AttributeID>Year Number</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4673987c-e375-47ff-85c8-7c52d4b3c8cf">
+          <AttributeID>Quarter Number</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6d2b4be4-4b8f-4ce2-85e1-8d7b17e9d3f2">
+          <AttributeID>Month Number</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3b303e94-aea6-4294-8e6a-aa0b04cbd852">
+          <AttributeID>Month Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ccd9a813-38c5-46e4-a960-3defcf869ba1">
+          <AttributeID>Day Of Month</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6e9ca93b-655f-4cb7-a146-718b14e1c5eb">
+          <AttributeID>Day Of Week Number</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d4810557-b14d-4030-9976-d6119e202f73">
+          <AttributeID>Day Of Week Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a39e232d-864c-438d-9a78-4ed06d0f643e">
+          <AttributeID>Week Of Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0230e787-c901-49af-9e60-27d16b0ce762">
+          <AttributeID>Season</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0a51fdf9-ee4a-4fa2-9f2b-1fef9418f7e5">
+          <AttributeID>Is Weekend</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6e16cdf2-d8e2-42a7-aa35-f25c051f179d">
+          <AttributeID>Is Holiday</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3e24eff4-bf16-49ca-a15b-ce9b9b098f23">
+          <AttributeID>Year Quarter</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5a2a1de6-3e5b-4e28-9397-049c04a17598">
+          <AttributeID>Month Year</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="f0680e0e-162d-4f16-98fc-59a79a0c2da6">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="dcef0f36-c187-4a8e-8a0c-1ec717f3c145">
+      <ID>Dim Doctor</ID>
+      <Name>Dim Doctor</Name>
+      <DimensionID>Dim Doctor</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="b5b58d6e-cd0e-41eb-92d2-f4d235e22f0f">
+          <AttributeID>Doctor Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5c6babb3-3fb8-46a9-ada1-7469556c0d93">
+          <AttributeID>Doctor ID</AttributeID>
+          <AggregationUsage>None</AggregationUsage>
+        </Attribute>
+        <Attribute dwd:design-time-name="f36046ca-412e-4a4d-b242-646d56f81dca">
+          <AttributeID>License Number</AttributeID>
+          <AggregationUsage>None</AggregationUsage>
+        </Attribute>
+        <Attribute dwd:design-time-name="949f2323-9e9d-42ad-b307-2e38308385c6">
+          <AttributeID>Specialization Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="046483d1-32de-4017-8c26-4dda585b5f98">
+          <AttributeID>Department Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2c24e16b-35e7-4779-9f12-597eb3c6b45f">
+          <AttributeID>Qualification Category</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6baabe66-cf24-4b4e-b508-bf81262da9ef">
+          <AttributeID>Office Number</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1fcd5e5b-8c7a-49e6-ac82-4aac9938c987">
+          <AttributeID>Hire Date</AttributeID>
+          <AggregationUsage>None</AggregationUsage>
+        </Attribute>
+        <Attribute dwd:design-time-name="f7f182da-cda9-43dd-a4ca-a9b4ff3d3687">
+          <AttributeID>Is Active</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4446e818-5d9f-43d8-8668-5480b395ec68">
+          <AttributeID>Valid From</AttributeID>
+          <AggregationUsage>None</AggregationUsage>
+        </Attribute>
+        <Attribute dwd:design-time-name="9e491818-dc4f-4b3d-a1ae-9199c68b6419">
+          <AttributeID>Valid To</AttributeID>
+          <AggregationUsage>None</AggregationUsage>
+        </Attribute>
+        <Attribute dwd:design-time-name="cbc7bc16-aafd-429e-8b1d-b03870114320">
+          <AttributeID>Is Current</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="8259605a-e712-4076-a448-1debaf941776">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="89bc8b5c-96ab-4117-b0c5-8ce2044edbc3">
+      <ID>Dim Patient</ID>
+      <Name>Dim Patient</Name>
+      <DimensionID>Dim Patient</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="e827b923-a9fa-4055-aa1c-3117ac4f8ad5">
+          <AttributeID>Patient Key</AttributeID>
+          <AggregationUsage>None</AggregationUsage>
+        </Attribute>
+        <Attribute dwd:design-time-name="7bbd5835-d49b-4713-bed5-2ca73e885685">
+          <AttributeID>Medical Card Number</AttributeID>
+          <AggregationUsage>None</AggregationUsage>
+        </Attribute>
+        <Attribute dwd:design-time-name="7521771e-513e-471c-9dd7-4193cdbd4a47">
+          <AttributeID>Gender</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3b6e5ed7-1756-40c4-9b46-57a1a82b1f41">
+          <AttributeID>Blood Group</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a46ffedd-3541-4205-a864-5199f462869e">
+          <AttributeID>Age Years</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7ff3b437-5f3d-45eb-91ab-fe72b225f4c7">
+          <AttributeID>Age Group</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0564d501-b6a6-40a8-83b0-970f3c5d63ac">
+          <AttributeID>Registration Date</AttributeID>
+          <AggregationUsage>None</AggregationUsage>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="0f91b766-9579-4aee-b177-875a9ee8f184">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="dbd2b42d-60f0-4051-9643-e6d5c8b86e31">
+      <ID>Dim Medicine</ID>
+      <Name>Dim Medicine</Name>
+      <DimensionID>Dim Medicine</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="281ad86a-8e7b-46cb-aaf6-baa3e0cd11c9">
+          <AttributeID>Medicine Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="28d344d4-7973-4ed1-9d79-239f36ed4a88">
+          <AttributeID>Active Substance</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a2dc740e-d9f3-44c9-91e9-4719b472b434">
+          <AttributeID>Pharmacological Group</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4b8aface-e83b-4390-b805-6293b7d68bc0">
+          <AttributeID>Form</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e9581094-a7be-4076-9c53-a345245ca73e">
+          <AttributeID>Manufacturer</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="05213364-9ce9-4536-99a6-579c5eff3142">
+          <AttributeID>Unit Price</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="347090a8-1cc3-4ded-b384-8019ea396b00">
+          <AttributeID>Price Category</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="95a1769a-e1a7-4826-a64b-3be2eb3c9d5b">
+          <AttributeID>Requires Prescription</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="ef263d0d-e59f-41b4-a4f8-4b9412eabc40">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="cb85542e-aea2-4fc5-96d6-fbe778268335">
+      <ID>Dim Date</ID>
+      <Name>Dim Date</Name>
+      <DimensionID>Dim Date</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="1108361a-ee21-4b2f-a5fb-743ea76a2437">
+          <AttributeID>Date Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="89814cb7-af14-471f-bdcf-8637b5175a3e">
+          <AttributeID>Full Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a6a33d60-3a7e-4af5-aebe-6deb27b142f3">
+          <AttributeID>Year Number</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="87e9e710-443e-4cfc-bf87-830d8bf8841b">
+          <AttributeID>Quarter Number</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="eef3de73-cccc-40fa-bb68-e607cc71b124">
+          <AttributeID>Month Number</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="933b6848-c74e-4ef7-9a65-ed76886c588a">
+          <AttributeID>Month Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e9502190-605a-4707-a27f-c7bcdf3e5b70">
+          <AttributeID>Day Of Month</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2ebe6cd5-8f4c-491b-b323-a810be135442">
+          <AttributeID>Day Of Week Number</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0328b72f-39a5-4e41-8bc6-16e52dc55e46">
+          <AttributeID>Day Of Week Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b5e270ae-f5ba-490d-8c6d-bad86cd748ea">
+          <AttributeID>Week Of Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="832dfa0e-d494-473b-8e2c-5f4ac3ca24ac">
+          <AttributeID>Season</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="93a1f842-9263-4344-b27e-39d86dc1aa45">
+          <AttributeID>Is Weekend</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="83a18b6b-b14f-4697-8a23-c6d7934c90fe">
+          <AttributeID>Is Holiday</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="838c6ecd-f98c-4605-aa90-a235e6fdb8bd">
+          <AttributeID>Year Quarter</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5e8e0345-fa0f-4173-810b-18a8ad0182d5">
+          <AttributeID>Month Year</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="2d19ab72-007b-4b77-8917-2b6245a379aa">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+  </Dimensions>
+  <Perspectives>
+    <Perspective dwd:design-time-name="145801c9-44a9-4d36-a79e-e12015325df5">
+      <ID>Perspective</ID>
+      <Name>Clinical Analytics</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Dimensions>
+        <Dimension dwd:design-time-name="5fcebe3c-147f-435d-8ece-18718eb7dfbf">
+          <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="50634221-c6bf-4e44-b75b-7e9bd8922199">
+              <AttributeID>Status Key</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="d943dc98-cda2-4b44-ae29-6f1d69ab1165">
+              <AttributeID>Diagnosis Type</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="6e633826-6382-43c7-a8d0-10b1f3da4a9a">
+              <AttributeID>Status</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="58b56a0e-cd33-4c7a-874b-7982ef8bd2a8">
+              <AttributeID>Is Closed Case</AttributeID>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension dwd:design-time-name="35f9dafc-0321-421c-ad6b-0a9bcb42232b">
+          <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="0591fc52-cd83-4ed9-b426-55d31a1fda10">
+              <AttributeID>Date Key</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="83518080-ecf4-4cef-b4f1-e0524d8152c7">
+              <AttributeID>Full Date</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="748e3f36-6032-4ae7-91c2-caad2d281722">
+              <AttributeID>Year Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="42517162-abcf-4e60-a34c-4bb0969360ff">
+              <AttributeID>Quarter Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="d9826fe7-910a-45ad-a825-5c21bcdb2135">
+              <AttributeID>Month Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="8a577a16-f8f5-42d6-915a-48bfcc8a6799">
+              <AttributeID>Month Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="f728d71f-dfa8-4581-bc0c-c4eb6278fc71">
+              <AttributeID>Day Of Month</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="7b58f15d-2a69-44cd-a5fc-c1665aa89779">
+              <AttributeID>Day Of Week Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="f32b4f3b-1cdd-4922-b254-5375c8b810a8">
+              <AttributeID>Day Of Week Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="e9c427a5-0af7-46a6-bd27-ad3a6c7cfb45">
+              <AttributeID>Week Of Year</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="ea48958d-f879-46cf-b2ff-75b1ffc4a7a6">
+              <AttributeID>Season</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="1ee69832-a450-43da-a816-61050a1f2c6e">
+              <AttributeID>Is Weekend</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="876f5e46-57d6-4841-91cc-dcc605aac337">
+              <AttributeID>Is Holiday</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="0dc6f1c5-8085-4c06-933e-37b559a67c5a">
+              <AttributeID>Year Quarter</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="6881a802-7ed6-437d-b2c9-dc6775911ddc">
+              <AttributeID>Month Year</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="65adbe5d-5cf5-459a-934d-1bfefcb14a20">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+        <Dimension dwd:design-time-name="23704821-e19c-401c-8d3b-dacc8e4eade6">
+          <CubeDimensionID>Dim Disease</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="4b5b9253-3c51-4371-9679-bbe4fa433c32">
+              <AttributeID>Disease Key</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="37fcb6d7-cfc6-447f-8fb8-295a8714b8ce">
+              <AttributeID>ICD10 Code</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="1e812ad1-3ef3-42f0-a946-56ae61cfd484">
+              <AttributeID>Disease Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="febdb5ee-38bb-4bbc-8c26-5aad8d9c800d">
+              <AttributeID>Disease Category</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="fa1cfbf6-a908-4ae8-8891-a8ac6ff87584">
+              <AttributeID>Severity Level</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="8e29241e-1214-4759-a763-5cd68992890d">
+              <AttributeID>Is Chronic</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="56794c7c-9b3a-430a-8b7f-f0fb7abc77ee">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+        <Dimension dwd:design-time-name="fdff63ec-4880-444c-9079-ed9ce4ee6292">
+          <CubeDimensionID>Recovery Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="f7107368-8b23-4596-9d9e-8a758ba86684">
+              <AttributeID>Date Key</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="9d60fbe6-b23d-436b-bcab-3fb1ce70c9d8">
+              <AttributeID>Full Date</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="7069555f-89b4-4b47-a4e7-743c52cadc46">
+              <AttributeID>Year Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="0e49f70d-0348-46e8-bdf1-dd547b5a7fc8">
+              <AttributeID>Quarter Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="945b988e-8bef-43d7-80ce-b0b3d8e3f590">
+              <AttributeID>Month Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="3bb2c03c-e0dc-4c23-a49f-c24b56d595be">
+              <AttributeID>Month Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="76aa8e6f-f64e-4803-a798-778e5a73c6a9">
+              <AttributeID>Day Of Month</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="bf4eb4c2-ff87-4729-b3bc-e03c1c5382c4">
+              <AttributeID>Day Of Week Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="5d610bf0-6835-4250-b4cb-9e45407ce438">
+              <AttributeID>Day Of Week Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="6d5f6dee-f47b-4d02-968c-031cd5a0d372">
+              <AttributeID>Week Of Year</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="7c817665-5f8e-4ac9-8160-24ca177732dd">
+              <AttributeID>Season</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="c4f6ca73-a11d-4e67-b742-92799afc1c88">
+              <AttributeID>Is Weekend</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="96c58873-5aa6-439c-80c7-a7249e7836e7">
+              <AttributeID>Is Holiday</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="3a71d5c4-a0c5-42a7-9099-46a6444111ac">
+              <AttributeID>Year Quarter</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="bbb1f880-da12-4c85-8a3e-2636548627a1">
+              <AttributeID>Month Year</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="28eae699-30b1-4777-8864-347410fc5e27">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+        <Dimension dwd:design-time-name="5de9bcd8-5495-4b41-9de1-19196bd121c2">
+          <CubeDimensionID>Dim Doctor</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="fffc55aa-88f2-4c6f-b02f-c7a3a6ab47ff">
+              <AttributeID>Doctor Key</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="d659827d-f0a9-4e48-abeb-b684aa59c354">
+              <AttributeID>Doctor ID</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="46168555-0736-4b2f-a123-d360244b62b9">
+              <AttributeID>License Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="eff268d6-4744-4c8e-b1f7-ead37352a932">
+              <AttributeID>Specialization Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="0672ca2b-ee39-4cba-badb-56feeff3789a">
+              <AttributeID>Department Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="9c98d2f0-a6ae-4a86-9d0b-25a5af74ff26">
+              <AttributeID>Qualification Category</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="4e9f1837-f452-4407-b385-26673e8a4c59">
+              <AttributeID>Office Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="0004b6fe-a8b7-43c0-bd59-4bceedb3a98d">
+              <AttributeID>Hire Date</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="29cb44aa-040e-4609-bf5a-3da73daac959">
+              <AttributeID>Is Active</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="d4980a3a-402b-4462-adc6-11407e98d223">
+              <AttributeID>Valid From</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="c9013c39-7d50-4277-9cc0-6a63cc5d233e">
+              <AttributeID>Valid To</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="bfc02614-13f9-4c91-be59-144ae5acf536">
+              <AttributeID>Is Current</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="5480d550-6168-4b4c-875f-f171f08e1e8c">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+        <Dimension dwd:design-time-name="f22b8c49-46b9-4ba0-b97f-a0049afcfe13">
+          <CubeDimensionID>Dim Patient</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="16349754-45ec-4106-99ce-8f2cc0b4689a">
+              <AttributeID>Patient Key</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="2b12cd06-0fc1-43ae-a2da-f75395becdb1">
+              <AttributeID>Medical Card Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="260784f8-e685-49b0-8e4e-8fa553ddf04d">
+              <AttributeID>Gender</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="d2a82411-ae18-423f-af48-4782683c0da6">
+              <AttributeID>Blood Group</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="6526dd18-fc84-4c6f-aa5c-09ac823fb531">
+              <AttributeID>Age Years</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="4893e7ef-8c4c-4cb0-811e-5c9346f96b22">
+              <AttributeID>Age Group</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="87c8a3f3-2b48-4099-ba79-2704593f6e26">
+              <AttributeID>Registration Date</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="12609b32-f921-412d-8838-35c7680ede47">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+        <Dimension dwd:design-time-name="8ae45979-7883-4f2d-bbed-b73b03a0ae04">
+          <CubeDimensionID>Dim Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="c91f7d14-992c-4ca1-b205-9813cf1c0b3e">
+              <AttributeID>Date Key</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="6cdb9a9a-5ed8-428c-8829-c463cf9591ef">
+              <AttributeID>Full Date</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="5750d715-7f95-483e-8b8f-6c215e3ead85">
+              <AttributeID>Year Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="caf4075b-aed3-42de-916f-e378e675f402">
+              <AttributeID>Quarter Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="8e6483d0-3093-40db-876b-2eabd22e6cc3">
+              <AttributeID>Month Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="ec57edd7-4f4a-43ef-8dd1-72f3362d1f3a">
+              <AttributeID>Month Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="b212ebfb-06f7-4aa8-b6b7-eb852b260e72">
+              <AttributeID>Day Of Month</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="15f445af-c942-4bea-bc3b-c3dd9b680008">
+              <AttributeID>Day Of Week Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="62219538-f68d-4fe3-a9be-47ab2ddf51b1">
+              <AttributeID>Day Of Week Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="7cbb6d2f-2da1-4c58-a999-b9fc8787550c">
+              <AttributeID>Week Of Year</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="9be4e887-234d-40da-ada8-17cba0019754">
+              <AttributeID>Season</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="89124f4e-5520-47de-b1ae-d9dd0007dae4">
+              <AttributeID>Is Weekend</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="0eb558a1-97d9-410e-9b8f-1ad8bee2692f">
+              <AttributeID>Is Holiday</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="92326fb3-b9c8-4b34-bd63-bc162e8429ee">
+              <AttributeID>Year Quarter</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="00659e82-ff2f-4ebd-ad51-7fb85127db68">
+              <AttributeID>Month Year</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="0901d53c-6e15-4931-88b8-f5ed51019d29">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+      </Dimensions>
+      <MeasureGroups>
+        <MeasureGroup dwd:design-time-name="d5754796-2a8b-40a5-be27-777b58ab4961">
+          <MeasureGroupID>Fact Diagnoses</MeasureGroupID>
+          <Measures>
+            <Measure dwd:design-time-name="2359c880-2a31-44fa-a5b8-65fed8f86b30">
+              <MeasureID>Treatment Days</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="0983173c-8c54-492e-8f63-ac2f1eabb252">
+              <MeasureID>Is Recovered</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="109b3a78-ef0f-46f4-aa5e-82ea0a7d7f3f">
+              <MeasureID>Is Improved</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="87c4bf8e-901d-41be-a49f-e939555eb91a">
+              <MeasureID>Is Hospitalized</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="e30da499-32ed-40aa-9b7c-8d1d5f64b5f7">
+              <MeasureID>Diagnosis Count</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="d6d7eda6-504a-417e-8bb7-235e833cbf01">
+              <MeasureID>Fact Diagnoses Count</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="2f1c9975-fae8-4e09-a6b4-dbe28dbadc3d">
+              <MeasureID>Minimum Treatment Days</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="e2b1322b-070b-4e5f-ac59-761195b39b25">
+              <MeasureID>Maximum Treatment Days</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="e5616983-fffb-473f-a597-06120d3f7a7d">
+              <MeasureID>Treatment Days 1</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="768f69bd-46ac-4705-8148-7672a546f043">
+              <MeasureID>Treatment Days Count</MeasureID>
+            </Measure>
+          </Measures>
+        </MeasureGroup>
+        <MeasureGroup dwd:design-time-name="c1ffac07-e773-4ceb-b96a-29fc4f27556f">
+          <MeasureGroupID>Fact Diagnoses 1</MeasureGroupID>
+          <Measures>
+            <Measure dwd:design-time-name="dcb79c7e-eea8-4505-bcb0-c8137fa85b96">
+              <MeasureID>Patient Key Distinct Count</MeasureID>
+            </Measure>
+          </Measures>
+        </MeasureGroup>
+      </MeasureGroups>
+      <Calculations>
+        <Calculation dwd:design-time-name="4b2f4d75-c835-4e97-a2bb-d4ac1cf21ccc">
+          <Name>Top 10 Diseases</Name>
+          <Type>Set</Type>
+        </Calculation>
+        <Calculation dwd:design-time-name="cc470595-e841-4c68-81e9-04dd54e03bb4">
+          <Name>[Measures].[Recovery Rate %]</Name>
+          <Type>Member</Type>
+        </Calculation>
+        <Calculation dwd:design-time-name="e7f63a8d-02f3-40ef-b3ba-4a77de66373c">
+          <Name>[Measures].[Hospitalization Rate %]</Name>
+          <Type>Member</Type>
+        </Calculation>
+        <Calculation dwd:design-time-name="38d85ae5-1cd3-4cf1-af4a-6921c43aa5a1">
+          <Name>[Measures].[Avg Treatment Days]</Name>
+          <Type>Member</Type>
+        </Calculation>
+        <Calculation dwd:design-time-name="0227aab3-8965-4c7b-a358-6b448660510c">
+          <Name>[Measures].[Share of Total Diagnoses %]</Name>
+          <Type>Member</Type>
+        </Calculation>
+        <Calculation dwd:design-time-name="bc315435-5a07-485d-ae39-6fe924676dd8">
+          <Name>[Measures].[Diagnoses YTD]</Name>
+          <Type>Member</Type>
+        </Calculation>
+        <Calculation dwd:design-time-name="a763a4b2-a655-4a4f-970b-7aeb5d084b86">
+          <Name>[Measures].[Diagnoses PY]</Name>
+          <Type>Member</Type>
+        </Calculation>
+        <Calculation dwd:design-time-name="f8a529f7-191a-4083-9ef4-d6048cf47f94">
+          <Name>[Measures].[Diagnoses YoY Growth %]</Name>
+          <Type>Member</Type>
+        </Calculation>
+        <Calculation dwd:design-time-name="a5952a32-887a-4d80-abc3-ba964754ed1a">
+          <Name>[Measures].[Doctor Rank]</Name>
+          <Type>Member</Type>
+        </Calculation>
+        <Calculation dwd:design-time-name="5fe23c0c-e35b-4b00-bc3b-31b5e6f4f016">
+          <Name>[Measures].[Diagnoses 3M Moving Avg]</Name>
+          <Type>Member</Type>
+        </Calculation>
+        <Calculation dwd:design-time-name="1e6a8e2b-60e6-4d6a-9012-962c23224e61">
+          <Name>[Measures].[Treatment Success Rate %]</Name>
+          <Type>Member</Type>
+        </Calculation>
+      </Calculations>
+      <Kpis>
+        <Kpi dwd:design-time-name="ba3944a0-c51b-4b5f-b79b-c589d3280ae7">
+          <KpiID>KPI</KpiID>
+        </Kpi>
+        <Kpi dwd:design-time-name="c512c596-f715-4c06-a05a-d9eba9f0608c">
+          <KpiID>KPI 1</KpiID>
+        </Kpi>
+      </Kpis>
+    </Perspective>
+    <Perspective dwd:design-time-name="2a434ff4-fa24-4b7c-b1f6-cdeb62068438">
+      <ID>Perspective 1</ID>
+      <Name>Pharmacy Analytics</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Dimensions>
+        <Dimension dwd:design-time-name="63124aac-2d11-4c01-bd99-a98c9c509f03">
+          <CubeDimensionID>Dim Disease</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="4ca385bd-53a0-44ac-81b7-194e9317975f">
+              <AttributeID>Disease Key</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="7cb9973e-ac2a-41da-8b40-0bc9b8b55cb5">
+              <AttributeID>ICD10 Code</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="11d3ad94-8fc7-405e-83d9-5f4b0424afd4">
+              <AttributeID>Disease Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="814cd203-b19f-42f2-a808-cba71de9d44b">
+              <AttributeID>Disease Category</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="62fb97fe-9321-4c1f-81e1-c26c6fdb4b7c">
+              <AttributeID>Severity Level</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="2272ef07-ae89-4a92-a7b4-1cdf608a776d">
+              <AttributeID>Is Chronic</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="98097be0-d425-4a94-accf-3fcb4dea8a32">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+        <Dimension dwd:design-time-name="0b42d0b6-f42b-4ab0-92c5-a5134f4e4548">
+          <CubeDimensionID>Dim Doctor</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="850f5b38-56a7-4e39-ae03-eb9e2540f1a4">
+              <AttributeID>Doctor Key</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="6c6e7838-4117-47b8-bd71-44eb7d0da8f2">
+              <AttributeID>Doctor ID</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="51f3503b-64f4-48a9-b6c5-1fd5ca810d6c">
+              <AttributeID>License Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="9a75484d-c513-43f6-9060-356f548137d4">
+              <AttributeID>Specialization Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="2ad705fd-ed13-40e1-82a1-e1d5c42227a8">
+              <AttributeID>Department Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="82cdf774-3abf-443a-8508-479e82de750e">
+              <AttributeID>Qualification Category</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="7701cd86-0428-4733-8a23-92501e63cd1a">
+              <AttributeID>Office Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="f80d9fd4-ec89-4cfe-aefa-0f71b82ebadb">
+              <AttributeID>Hire Date</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="c56d03b5-79b2-4df1-b486-793d85818ebb">
+              <AttributeID>Is Active</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="5d407781-6919-4fc3-a9bc-797fd4dfc998">
+              <AttributeID>Valid From</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="9b047162-67db-4c91-8223-9eda597fe663">
+              <AttributeID>Valid To</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="ac04e06c-d2d1-4cd5-9f14-819f170c35d5">
+              <AttributeID>Is Current</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="53d86c0b-f342-4005-a6a2-3549e7601d11">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+        <Dimension dwd:design-time-name="390cdf4a-ab5c-409b-9449-1953bcac04b3">
+          <CubeDimensionID>Dim Patient</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="a3865a83-f972-439d-bfa9-09465ec98976">
+              <AttributeID>Patient Key</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="546a03a1-ecfa-4db0-ad59-b6b471221643">
+              <AttributeID>Medical Card Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="1d7415dc-9d15-4e89-b618-8949f7d8b3e8">
+              <AttributeID>Gender</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="8753d98b-221f-4b1b-ae4e-bb37557f582c">
+              <AttributeID>Blood Group</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="a21c8940-9f05-419e-80eb-93127954c0ef">
+              <AttributeID>Age Years</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="ee42eb94-6b04-449a-9cfb-5515b7e1d3f2">
+              <AttributeID>Age Group</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="4ce83993-3da8-464c-ad92-b4cc5646fcb4">
+              <AttributeID>Registration Date</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="d3919671-efc6-4b8f-8ce9-a574e9318661">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+        <Dimension dwd:design-time-name="2b9e8000-784d-4aee-9910-7b055df98950">
+          <CubeDimensionID>Dim Medicine</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="bba96cfd-e355-4bba-bb7a-a5d9ff55274f">
+              <AttributeID>Medicine Key</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="b788fb81-d8b5-4f9d-a20f-e543555a179c">
+              <AttributeID>Active Substance</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="d7ae76bd-3c0c-4d93-99a6-b86aad4adb86">
+              <AttributeID>Pharmacological Group</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="c93becac-3429-4254-a0de-87e7e784c5e6">
+              <AttributeID>Form</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="3dba10ff-76b6-45e3-bf06-cdad232866d2">
+              <AttributeID>Manufacturer</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="8a3d21fa-888f-4160-bac8-a13d731b8077">
+              <AttributeID>Unit Price</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="6c19640f-2028-45c3-a4fc-a9516978d3cd">
+              <AttributeID>Price Category</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="d9d8a200-78db-4641-a8f2-720e699a7670">
+              <AttributeID>Requires Prescription</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="9bf48d05-c4d1-45a6-9407-ea742827f935">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+        <Dimension dwd:design-time-name="4047a615-ffd3-4ef2-972f-2c8ada85162a">
+          <CubeDimensionID>Dim Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="9c6a3d5d-fee6-4386-8445-fbf59fb62928">
+              <AttributeID>Date Key</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="95ceec2b-3ba7-44fb-92ea-7f475dd3e539">
+              <AttributeID>Full Date</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="68f83626-6dfd-4aee-8cfd-c070be327b5a">
+              <AttributeID>Year Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="f91cb18e-3aff-49e1-b7bf-8329e23da173">
+              <AttributeID>Quarter Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="86eec83e-49aa-4578-85cc-9b1726f967e3">
+              <AttributeID>Month Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="940a83be-a4b6-40d7-8621-26ecafeede62">
+              <AttributeID>Month Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="1d5400d7-c5a4-4a09-8a3c-0c1ac07ad3eb">
+              <AttributeID>Day Of Month</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="1b3ed1cd-cf9a-408a-9d8a-4f8629e98c6b">
+              <AttributeID>Day Of Week Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="7700d72e-c752-468e-992e-2b80575394af">
+              <AttributeID>Day Of Week Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="450edcab-feae-48f4-87fa-1220ab633cae">
+              <AttributeID>Week Of Year</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="59c817a9-2a20-4735-a68a-70082b0fa0ac">
+              <AttributeID>Season</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="2e563d59-c5b1-4b6d-83fb-12551ce9120f">
+              <AttributeID>Is Weekend</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="d28c51f4-f3fb-4a7a-905e-9dd6da1a6f9e">
+              <AttributeID>Is Holiday</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="c24f52bb-bf33-40fc-b6b4-26c5d9b6bf92">
+              <AttributeID>Year Quarter</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="93a60292-b75c-485f-be81-0064bbb1f2b0">
+              <AttributeID>Month Year</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="5f3bdc8e-e5e4-4030-88f5-dd28ed3cf510">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+      </Dimensions>
+      <MeasureGroups>
+        <MeasureGroup dwd:design-time-name="904b3799-4ac1-4db1-9cc3-60cd21a10579">
+          <MeasureGroupID>Fact Prescriptions</MeasureGroupID>
+          <Measures>
+            <Measure dwd:design-time-name="23e66ed3-c4a0-4038-bb01-b6c12d659899">
+              <MeasureID>Duration Days</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="efd20551-ba17-43ed-8c3c-cc1df3455660">
+              <MeasureID>Estimated Cost</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="6d2043e1-a99e-40de-abc5-d660eee3978e">
+              <MeasureID>Effectiveness Score</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="6b87cb26-18cb-493c-b7bd-2c7daf8df2d5">
+              <MeasureID>Prescription Count</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="2960cbd8-ab15-4b7d-9285-1b0cb1cc4cfa">
+              <MeasureID>Fact Prescriptions Count</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="ee34e820-80a1-4355-97ac-f7959448ed25">
+              <MeasureID>Minimum Effectiveness Score</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="9f782393-078c-4176-b411-a399ed1fbde5">
+              <MeasureID>Maximum Effectiveness Score</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="8c101fb5-97ea-43b5-95ae-834e002d47b4">
+              <MeasureID>Effectiveness Score Count</MeasureID>
+            </Measure>
+          </Measures>
+        </MeasureGroup>
+      </MeasureGroups>
+      <Calculations>
+        <Calculation dwd:design-time-name="524bee93-3d49-469a-a497-5239ea9264a3">
+          <Name>[Measures].[Avg Effectiveness]</Name>
+          <Type>Member</Type>
+        </Calculation>
+        <Calculation dwd:design-time-name="4bf6702a-42cc-4adf-8122-4e41b9da103e">
+          <Name>[Measures].[Avg Prescription Cost]</Name>
+          <Type>Member</Type>
+        </Calculation>
+      </Calculations>
+      <Kpis>
+        <Kpi dwd:design-time-name="72ef6b3e-cb67-48be-9712-fee9b4fb3914">
+          <KpiID>KPI</KpiID>
+        </Kpi>
+      </Kpis>
+    </Perspective>
+  </Perspectives>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="87571df0-9392-487e-9373-16f05aa65583">
+      <ID>Fact Diagnoses</ID>
+      <Name>Fact Diagnoses</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="d6a4c124-ec8e-40b7-941b-6a5a36aa14dc">
+          <ID>Treatment Days</ID>
+          <Name>Total Treatment Days</Name>
+          <Source dwd:design-time-name="91d5e53e-7de9-4459-af2c-ac59bfe56d75">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="196f9f39-4638-4111-996f-ce8b9af53ae5">
+              <TableID>dbo_Fact_Diagnoses</TableID>
+              <ColumnID>TreatmentDays</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="06c4cc04-a770-4771-9811-aeb92d7afe62">
+          <ID>Is Recovered</ID>
+          <Name>Recovered Cases</Name>
+          <Source dwd:design-time-name="2087e0a9-c88e-4a59-b22e-376fa9ab10f6">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="cf837e1b-c572-4edf-81c5-93bcfe781b0f">
+              <TableID>dbo_Fact_Diagnoses</TableID>
+              <ColumnID>IsRecovered</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="9fbee375-a074-4611-b8f2-f94e09da5be7">
+          <ID>Is Improved</ID>
+          <Name>Improved Cases</Name>
+          <Source dwd:design-time-name="114291f4-1fda-44a2-acda-206e6ae4480b">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="dd650619-8031-4cde-8adf-9edb66f5440d">
+              <TableID>dbo_Fact_Diagnoses</TableID>
+              <ColumnID>IsImproved</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="ecc04a46-4150-4525-8069-d386ce7df29d">
+          <ID>Is Hospitalized</ID>
+          <Name>Hospitalized Cases</Name>
+          <Source dwd:design-time-name="e3a56e67-2923-4d3d-8e97-f659203f3bdf">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="a9665a25-34f2-42f9-9c9f-6cf14fc62798">
+              <TableID>dbo_Fact_Diagnoses</TableID>
+              <ColumnID>IsHospitalized</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="6ce16edf-ddea-45bb-b43e-11aeb10e5b04">
+          <ID>Diagnosis Count</ID>
+          <Name>Total Diagnoses</Name>
+          <Source dwd:design-time-name="c92a1237-4fe0-46c9-9df8-2cd0ed8f1f3e">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="4e3e8555-f9aa-4b6f-a77c-f913e9c96d9c">
+              <TableID>dbo_Fact_Diagnoses</TableID>
+              <ColumnID>DiagnosisCount</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="569b2346-6448-4f3a-94b2-5ce9d2a38020">
+          <ID>Fact Diagnoses Count</ID>
+          <Name>Fact Diagnoses Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="2deacc8c-f4ae-4d73-8be5-655174a687e4">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="70f8fd02-ff00-4750-a71d-180289c77edf">
+              <TableID>dbo_Fact_Diagnoses</TableID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="546b9c81-6617-4be2-9b45-84e0b65727fa">
+          <ID>Minimum Treatment Days</ID>
+          <Name>MinTreatment Days</Name>
+          <AggregateFunction>Min</AggregateFunction>
+          <Source dwd:design-time-name="8a7311ef-f70d-4a38-83cd-14fbe33d8abf">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="9bc222c4-dbf7-4304-87af-0d0034c579d2">
+              <TableID>dbo_Fact_Diagnoses</TableID>
+              <ColumnID>TreatmentDays</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="32f725c5-7b18-4ef3-980b-b2d6a8f443ae">
+          <ID>Maximum Treatment Days</ID>
+          <Name>Max Treatment Days</Name>
+          <AggregateFunction>Max</AggregateFunction>
+          <Source dwd:design-time-name="00e9afb3-fb22-440a-b141-873a18c89b75">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="b8e23eb6-911b-43bd-8251-b2fb4c713d82">
+              <TableID>dbo_Fact_Diagnoses</TableID>
+              <ColumnID>TreatmentDays</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="b01cb4a0-3554-43a8-96b7-4758c4b0210f">
+          <ID>Treatment Days 1</ID>
+          <Name>Avg Treatment Days Base</Name>
+          <AggregateFunction>AverageOfChildren</AggregateFunction>
+          <Source dwd:design-time-name="578d56bd-b619-43ef-86b8-bd9e241aed09">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="326dd9cd-4f60-4aab-a5e0-97630b5b02f8">
+              <TableID>dbo_Fact_Diagnoses</TableID>
+              <ColumnID>TreatmentDays</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="917a2135-ec5b-4638-990e-6cefc5f8e5b4">
+          <ID>Treatment Days Count</ID>
+          <Name>Closed Cases Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <DataType>Integer</DataType>
+          <Source dwd:design-time-name="3de31c16-8b1e-4c6b-a56b-83d76543ea7e">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="1381f7b9-2e85-4fd9-a1ee-5576632d6a90">
+              <TableID>dbo_Fact_Diagnoses</TableID>
+              <ColumnID>TreatmentDays</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <EstimatedRows>599995</EstimatedRows>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="bc383baf-eac5-4dc3-bc0a-c4ea21e29f25">
+          <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="1ce35801-2dc2-431e-8e72-fea07fe01552">
+              <AttributeID>Status Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="64c1f598-d288-44a8-b412-02c2b2bd1ace">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="de8e7ab9-8b18-4f3f-a5a8-cec97d926928">
+                    <TableID>dbo_Fact_Diagnoses</TableID>
+                    <ColumnID>StatusKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="5046fff1-85b5-47ae-ac31-f3ef360d147d">
+          <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="295c960b-d651-4c2e-9e14-41d3900c6f4c">
+              <AttributeID>Date Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="4c19ec4d-9467-4f2b-90cf-37681f0f9590">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="a72859d6-8036-4e8b-a639-2c1c8905fa5f">
+                    <TableID>dbo_Fact_Diagnoses</TableID>
+                    <ColumnID>DiagnosisDateKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="130cb951-f171-4fbb-a561-8192270b5833">
+          <CubeDimensionID>Dim Disease</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="041d424b-2867-44a7-bc35-b117ece7df94">
+              <AttributeID>Disease Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="0475df28-b1c9-49bd-b82c-bdbc773c518d">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="a494afc7-233c-468d-b8a4-624c02862b05">
+                    <TableID>dbo_Fact_Diagnoses</TableID>
+                    <ColumnID>DiseaseKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="b4d9a367-9c98-4e49-8d26-8f73b6756219">
+          <CubeDimensionID>Recovery Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="3959f949-1244-480e-b00f-03b745ec0e79">
+              <AttributeID>Date Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="293cb838-f118-44bb-a471-6dc89f52f5c3">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e721f6ed-b188-4e3a-a6fe-b8ae6bd331d8">
+                    <TableID>dbo_Fact_Diagnoses</TableID>
+                    <ColumnID>RecoveryDateKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="f386585e-74bd-48ea-b19c-bc1f0027f4e6">
+          <CubeDimensionID>Dim Doctor</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="14670b41-c5c1-4ce3-8024-0570a94550fe">
+              <AttributeID>Doctor Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="04e93272-e582-4099-9f84-65490ba3d6ae">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="422059d1-7a56-44d1-82a6-c18692d5b46d">
+                    <TableID>dbo_Fact_Diagnoses</TableID>
+                    <ColumnID>DoctorKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="9440d304-0331-4137-840c-a47865644a7c">
+          <CubeDimensionID>Dim Patient</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="5ab9e8a7-20cf-445a-979b-e115f73f8a64">
+              <AttributeID>Patient Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="bad100d7-313b-49f3-8c0c-6fe243a4d26c">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="bf74e00c-bfff-432f-890c-65d54c0f078f">
+                    <TableID>dbo_Fact_Diagnoses</TableID>
+                    <ColumnID>PatientKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+      <AggregationDesigns />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="f18a107f-f290-4020-9ae8-3c3a7c61f035">
+      <ID>Fact Prescriptions</ID>
+      <Name>Fact Prescriptions</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="93ef1617-bdf7-485e-8cfe-359a5da81216">
+          <ID>Duration Days</ID>
+          <Name>Total Duration Days</Name>
+          <Source dwd:design-time-name="bcd3df71-a9e1-4f13-8128-a55514b02940">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="d9128297-a499-4002-b966-6fbde948057b">
+              <TableID>dbo_Fact_Prescriptions</TableID>
+              <ColumnID>DurationDays</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="0067f53c-7f78-48bd-91d0-95929efd4173">
+          <ID>Estimated Cost</ID>
+          <Name>Total Estimated Cost</Name>
+          <Source dwd:design-time-name="0fcac37b-db9b-4bdc-83e5-c849250fb147">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="c2b96099-4873-4473-88e1-79434d00f887">
+              <TableID>dbo_Fact_Prescriptions</TableID>
+              <ColumnID>EstimatedCost</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="5c52d4a2-5ae1-4ff4-81e9-4bd9ea850c9b">
+          <ID>Effectiveness Score</ID>
+          <Name>Total Effectiveness Score</Name>
+          <Source dwd:design-time-name="dbb10694-f038-4d3b-89a6-966e58d822e8">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="b1049c29-e878-4ca3-a614-ebeb0bcb758e">
+              <TableID>dbo_Fact_Prescriptions</TableID>
+              <ColumnID>EffectivenessScore</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="e9ca037b-ca04-4358-8728-8c28c895f36c">
+          <ID>Prescription Count</ID>
+          <Name>Total Prescriptions</Name>
+          <Source dwd:design-time-name="f17a8eb5-7b91-4a61-9591-4f3453c8e196">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="d4326335-0a36-47da-9236-19629c916b81">
+              <TableID>dbo_Fact_Prescriptions</TableID>
+              <ColumnID>PrescriptionCount</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="f9ffc66f-d006-4394-ac53-d67323b4dee7">
+          <ID>Fact Prescriptions Count</ID>
+          <Name>Fact Prescriptions Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="fdd2b1e9-c8a2-4647-9e47-087cd686a6a3">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="65ff1e79-5564-49b8-894a-2427f53a05a0">
+              <TableID>dbo_Fact_Prescriptions</TableID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="33c8d117-f371-446c-b03d-c326f04ec958">
+          <ID>Minimum Effectiveness Score</ID>
+          <Name>Min Effectiveness Score</Name>
+          <AggregateFunction>Min</AggregateFunction>
+          <Source dwd:design-time-name="8b957b6c-9158-46fc-b42e-286c148d67ed">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="2acaf448-ae77-4dae-8bc7-adf25aacdec4">
+              <TableID>dbo_Fact_Prescriptions</TableID>
+              <ColumnID>EffectivenessScore</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="cc9ee1d6-b660-4c42-aa89-07bed209ac71">
+          <ID>Maximum Effectiveness Score</ID>
+          <Name>Max Effectiveness Score</Name>
+          <AggregateFunction>Max</AggregateFunction>
+          <Source dwd:design-time-name="a9552479-7f07-47d7-8188-48751aca1a08">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="3d576d50-d6b9-4617-b12c-d0bb6fda7f38">
+              <TableID>dbo_Fact_Prescriptions</TableID>
+              <ColumnID>EffectivenessScore</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="7023acfb-efdd-453f-9b9d-21d9c965f738">
+          <ID>Effectiveness Score Count</ID>
+          <Name>Scored Prescriptions Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <DataType>Integer</DataType>
+          <Source dwd:design-time-name="4583ccdc-1d50-4646-9c31-6a62e107e054">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="b316ea8c-b299-47a3-83c3-8b1f9c45ac58">
+              <TableID>dbo_Fact_Prescriptions</TableID>
+              <ColumnID>EffectivenessScore</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <EstimatedRows>1199988</EstimatedRows>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="608fa92b-db94-4743-9fac-b16490463e6d">
+          <CubeDimensionID>Dim Medicine</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="06e84954-d2c1-4f67-9f41-ba13313f8612">
+              <AttributeID>Medicine Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="dc5aef91-ad0a-496d-ae4b-fe9d4fe2b8e4">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="999b467f-2258-43b3-91b9-6823200df21c">
+                    <TableID>dbo_Fact_Prescriptions</TableID>
+                    <ColumnID>MedicineKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="68dec0c3-553e-4357-bbf5-93b3fe220d4a">
+          <CubeDimensionID>Dim Patient</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="aa7005fa-b369-4218-8eed-7d509f6c2b84">
+              <AttributeID>Patient Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="075ef0ec-722b-49bf-9366-ee2ab4dad939">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="77bccea3-1bdf-48e9-ab1a-45e694961ae5">
+                    <TableID>dbo_Fact_Prescriptions</TableID>
+                    <ColumnID>PatientKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="56bae573-c1a2-483e-a6d5-046d72ec1ec4">
+          <CubeDimensionID>Dim Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="3fd8dfdd-adec-49fd-828c-c3244414d50f">
+              <AttributeID>Date Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="07b8138b-48eb-4ad2-a52e-16cf3b8f400a">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="b2484fc7-1da3-4a67-96a0-368b4efa8785">
+                    <TableID>dbo_Fact_Prescriptions</TableID>
+                    <ColumnID>PrescribedDateKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="55d5fdde-1a75-49e0-b2c3-30798f85b2f1">
+          <CubeDimensionID>Dim Doctor</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="6a2cf210-082d-4e26-a5e0-6b21aa5793fd">
+              <AttributeID>Doctor Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="ee11bbe3-c559-4c36-b6b1-7a0742cf371c">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="08105458-d00b-4e3f-81fa-cd14fff113aa">
+                    <TableID>dbo_Fact_Prescriptions</TableID>
+                    <ColumnID>DoctorKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="496dd057-ac36-449a-b507-f54de1f8b52b">
+          <CubeDimensionID>Dim Disease</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="40381a5a-6bab-413f-941b-c8a8b3f37434">
+              <AttributeID>Disease Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6fe0d218-b253-4a16-a189-3b89ebf30ee9">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="5e6c530d-eea2-4c61-a011-0f9e3c58f171">
+                    <TableID>dbo_Fact_Prescriptions</TableID>
+                    <ColumnID>DiseaseKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+      <AggregationDesigns />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="e4ed319f-121c-4cf7-b3d1-dc289098cfeb">
+      <ID>Fact Diagnoses 1</ID>
+      <Name>Fact Diagnoses 1</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="a4226875-3b2c-4cee-8e9a-00fd5aa85257">
+          <ID>Patient Key Distinct Count</ID>
+          <Name>Unique Patient Count</Name>
+          <AggregateFunction>DistinctCount</AggregateFunction>
+          <DataType>Integer</DataType>
+          <Source dwd:design-time-name="829b7a4c-9510-4811-8f68-c482fe4bfdc4">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="e7bb97f4-4eef-4fa1-8a5a-9027b0239c5c">
+              <TableID>dbo_Fact_Diagnoses</TableID>
+              <ColumnID>PatientKey</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="2c9a92ea-40ba-462c-9dc0-67d85a4698bb">
+          <CubeDimensionID>Dim Clinical Status</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="3ab83f98-0a0d-4bdd-8d6b-48058b5d14dd">
+              <AttributeID>Status Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="97258cfa-e563-4ff4-8542-1489df9447e2">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="f206fbce-0b25-4912-8ef3-56dcdf8410a6">
+                    <TableID>dbo_Fact_Diagnoses</TableID>
+                    <ColumnID>StatusKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="d33fb6d0-19a3-4e64-8c4c-37fd9dca5513">
+          <CubeDimensionID>Diagnosis Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="8215a2fa-58d9-4293-844b-7ed18a90fcc3">
+              <AttributeID>Date Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="9681a975-bc4c-4297-9bcf-31870c39a271">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="bc4d714e-ddc1-4cbb-9e56-7741613a031d">
+                    <TableID>dbo_Fact_Diagnoses</TableID>
+                    <ColumnID>DiagnosisDateKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="8d49549e-88bc-471f-be9d-171ba42edfc4">
+          <CubeDimensionID>Dim Disease</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="57643f16-bacb-4d96-9af6-cf02ce6a23ea">
+              <AttributeID>Disease Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="ecea2c29-bc04-4a06-af12-d8c7f15720cb">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="168ac4ca-b93e-491d-9ed5-40e8c72bde29">
+                    <TableID>dbo_Fact_Diagnoses</TableID>
+                    <ColumnID>DiseaseKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="7abedc4d-5545-46bb-97a7-223d755ef805">
+          <CubeDimensionID>Recovery Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="bf2b3549-5aa1-4cfd-b2ef-9122bc5018b0">
+              <AttributeID>Date Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="c0c3e3bf-615c-4efb-80b6-814f575a03b2">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3be237f5-84bf-40bd-94e6-03c0a0e56f8d">
+                    <TableID>dbo_Fact_Diagnoses</TableID>
+                    <ColumnID>RecoveryDateKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="48dbca5c-fcc7-4976-ae40-4dcff264974b">
+          <CubeDimensionID>Dim Doctor</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="e5724cbf-fa3f-4766-8881-cd949c7ea5cd">
+              <AttributeID>Doctor Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="42904151-590b-43c8-842a-8b07d172d004">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="57080be9-4b0b-4a16-92c0-14f484d3c493">
+                    <TableID>dbo_Fact_Diagnoses</TableID>
+                    <ColumnID>DoctorKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="8f058be6-2ab6-43d6-a7d4-c27db26c88c8">
+          <CubeDimensionID>Dim Patient</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="ffa28a0a-2abb-4d3b-b26d-7bf9e40bbb55">
+              <AttributeID>Patient Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6029ef8d-7873-4adf-b169-7936e34f0453">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="73cb648e-d5d5-41b1-98e9-86e475324094">
+                    <TableID>dbo_Fact_Diagnoses</TableID>
+                    <ColumnID>PatientKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="e9f07e81-e52e-4dc6-ab3d-3e0d409718cc">
+    <DataSourceViewID>Polyclinic DWH</DataSourceViewID>
+  </Source>
+  <MdxScripts>
+    <MdxScript dwd:design-time-name="a059ac9a-0ba6-4206-a490-3d9c13f448e3">
+      <ID>MdxScript</ID>
+      <Name>MdxScript</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Commands>
+        <Command>
+          <Text>/*
+The CALCULATE command controls the aggregation of leaf cells in the cube.
+If the CALCULATE command is deleted or modified, the data within the cube is affected.
+You should edit this command only if you manually specify how the cube is aggregated.
+*/
+CALCULATE;
+/* Обчислювані міри (Calculated Measures)  */
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Recovery Rate %]
+ AS IIF([Measures].[Total Diagnoses] = 0, NULL, [Measures].[Recovered Cases] / [Measures].[Total Diagnoses]),
+FORMAT_STRING = "Percent",
+VISIBLE = 1, ASSOCIATED_MEASURE_GROUP = 'Fact Diagnoses';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Hospitalization Rate %]
+ AS IIF([Measures].[Total Diagnoses] = 0, NULL, [Measures].[Hospitalized Cases] / [Measures].[Total Diagnoses]),
+FORMAT_STRING = "Percent",
+VISIBLE = 1, ASSOCIATED_MEASURE_GROUP = 'Fact Diagnoses';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Avg Treatment Days]
+ AS IIF([Measures].[Closed Cases Count] = 0, NULL, [Measures].[Total Treatment Days] / [Measures].[Closed Cases Count]),
+FORMAT_STRING = "#,##0.0",
+VISIBLE = 1, ASSOCIATED_MEASURE_GROUP = 'Fact Diagnoses';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Avg Effectiveness]
+ AS IIF([Measures].[Scored Prescriptions Count] = 0, NULL, [Measures].[Total Effectiveness Score] / [Measures].[Scored Prescriptions Count]),
+FORMAT_STRING = "#,##0.00",
+VISIBLE = 1, ASSOCIATED_MEASURE_GROUP = 'Fact Prescriptions';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Avg Prescription Cost]
+ AS IIF([Measures].[Total Prescriptions] = 0, NULL, [Measures].[Total Estimated Cost] / [Measures].[Total Prescriptions]),
+FORMAT_STRING = "#,##0.00",
+VISIBLE = 1, ASSOCIATED_MEASURE_GROUP = 'Fact Prescriptions';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Share of Total Diagnoses %]
+ AS IIF(
+        ([Measures].[Total Diagnoses], [Dim Disease].[Disease Key].[All]) = 0,
+        NULL,
+        [Measures].[Total Diagnoses] / ([Measures].[Total Diagnoses], [Dim Disease].[Disease Key].[All])
+    ),
+FORMAT_STRING = "Percent",
+VISIBLE = 1, ASSOCIATED_MEASURE_GROUP = 'Fact Diagnoses';
+
+/*  Time Intelligence (YTD, PY, YoY %) */
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Diagnoses YTD]
+ AS SUM(YTD([Diagnosis Date].[Calendar Hierarchy].CurrentMember), [Measures].[Total Diagnoses]),
+FORMAT_STRING = "#,##0",
+VISIBLE = 1, ASSOCIATED_MEASURE_GROUP = 'Fact Diagnoses';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Diagnoses PY]
+ AS (ParallelPeriod([Diagnosis Date].[Calendar Hierarchy].[Year Number], 1, [Diagnosis Date].[Calendar Hierarchy].CurrentMember), [Measures].[Total Diagnoses]),
+FORMAT_STRING = "#,##0",
+VISIBLE = 1, ASSOCIATED_MEASURE_GROUP = 'Fact Diagnoses';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Diagnoses YoY Growth %]
+ AS IIF([Measures].[Diagnoses PY] = 0 OR IsEmpty([Measures].[Diagnoses PY]), NULL,
+    ([Measures].[Total Diagnoses] - [Measures].[Diagnoses PY]) / [Measures].[Diagnoses PY]),
+FORMAT_STRING = "Percent",
+VISIBLE = 1, ASSOCIATED_MEASURE_GROUP = 'Fact Diagnoses';
+
+/*  Ranking та набір TOP-10  */
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Doctor Rank]
+ AS IIF(IsEmpty([Measures].[Total Diagnoses]), NULL,
+    RANK([Dim Doctor].[Doctor Key].CurrentMember,
+         ORDER([Dim Doctor].[Doctor Key].[Doctor Key].Members, [Measures].[Total Diagnoses], BDESC))),
+FORMAT_STRING = "#,##0",
+VISIBLE = 1, ASSOCIATED_MEASURE_GROUP = 'Fact Diagnoses';
+
+CREATE DYNAMIC SET CURRENTCUBE.[Top 10 Diseases]
+ AS TOPCOUNT([Dim Disease].[Disease Key].[Disease Key].Members, 10, [Measures].[Total Diagnoses]);
+
+/* Moving Averages (Ковзне середнє за 3 місяці) */
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Diagnoses 3M Moving Avg]
+ AS AVG(LastPeriods(3, [Diagnosis Date].[Calendar Hierarchy].CurrentMember), [Measures].[Total Diagnoses]),
+FORMAT_STRING = "#,##0.0",
+VISIBLE = 1, ASSOCIATED_MEASURE_GROUP = 'Fact Diagnoses';
+
+/* Custom Business Metric */
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Treatment Success Rate %]
+ AS IIF([Measures].[Total Diagnoses] = 0, NULL,
+    ([Measures].[Recovered Cases] + [Measures].[Improved Cases]) / [Measures].[Total Diagnoses]),
+FORMAT_STRING = "Percent",
+VISIBLE = 1, ASSOCIATED_MEASURE_GROUP = 'Fact Diagnoses';
+</Text>
+        </Command>
+      </Commands>
+    </MdxScript>
+  </MdxScripts>
+  <Kpis>
+    <Kpi dwd:design-time-name="61d90d7b-508a-47cf-86b2-caecbe864162">
+      <ID>KPI</ID>
+      <Name>Treatment Success KPI</Name>
+      <AssociatedMeasureGroupID>Fact Diagnoses</AssociatedMeasureGroupID>
+      <Value>[Measures].[Treatment Success Rate %]</Value>
+      <Goal>0.75</Goal>
+      <Status>CASE
+  WHEN KpiValue("Treatment Success KPI") &gt;= KpiGoal("Treatment Success KPI") THEN 1
+  WHEN KpiValue("Treatment Success KPI") &gt;= 0.65 THEN 0
+  ELSE -1
+END</Status>
+      <Trend>CASE
+  WHEN IsEmpty((ParallelPeriod([Diagnosis Date].[Calendar Hierarchy].[Year Number], 1, [Diagnosis Date].[Calendar Hierarchy].CurrentMember), KpiValue("Treatment Success KPI"))) THEN 0
+  WHEN KpiValue("Treatment Success KPI") &gt; (ParallelPeriod([Diagnosis Date].[Calendar Hierarchy].[Year Number], 1, [Diagnosis Date].[Calendar Hierarchy].CurrentMember), KpiValue("Treatment Success KPI")) THEN 1
+  WHEN KpiValue("Treatment Success KPI") &lt; (ParallelPeriod([Diagnosis Date].[Calendar Hierarchy].[Year Number], 1, [Diagnosis Date].[Calendar Hierarchy].CurrentMember), KpiValue("Treatment Success KPI")) THEN -1
+  ELSE 0
+END</Trend>
+      <TrendGraphic>Standard Arrow</TrendGraphic>
+      <StatusGraphic>Gauge - Ascending</StatusGraphic>
+    </Kpi>
+    <Kpi dwd:design-time-name="aa681ec7-5757-4cad-8dc7-30a189b7751e">
+      <ID>KPI 1</ID>
+      <Name>Hospitalization KPI</Name>
+      <AssociatedMeasureGroupID>Fact Diagnoses</AssociatedMeasureGroupID>
+      <Value>[Measures].[Hospitalization Rate %]</Value>
+      <Goal>0.05</Goal>
+      <Status>CASE
+  WHEN KpiValue("Hospitalization KPI") &lt;= KpiGoal("Hospitalization KPI") THEN 1
+  WHEN KpiValue("Hospitalization KPI") &lt;= 0.08 THEN 0
+  ELSE -1
+END</Status>
+      <Trend>0</Trend>
+      <TrendGraphic>Standard Arrow</TrendGraphic>
+      <StatusGraphic>Gauge - Ascending</StatusGraphic>
+    </Kpi>
+  </Kpis>
+</Cube>

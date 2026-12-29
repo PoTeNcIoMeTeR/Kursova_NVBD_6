@@ -1,0 +1,238 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="055e6496-51ef-4eef-a10c-c55e1e0ce59d" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Disease</ID>
+  <Name>Dim Disease</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2932" scrolltop="-6287" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="9271" y="16320" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01cc00009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Disease" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3366" height="3747" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000260d0000a30e0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Disease" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-2932</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-6287</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="5ccc4e91-1501-4b71-8431-2a00429011b4">
+    <DataSourceViewID>Polyclinic DWH</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="783492d1-262f-4c77-8aa6-6caf1974366a">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="f7b4bac6-5bda-456f-8257-7f4071a9f34c">
+      <ID>Disease Key</ID>
+      <Name>Disease Key</Name>
+      <Usage>Key</Usage>
+      <EstimatedCount>1000</EstimatedCount>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c5b8af1b-e273-4111-b3a3-42c60824eaac">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a28d1da1-97aa-48c8-9e70-ff2a08a5e39f">
+            <TableID>dbo_Dim_Disease</TableID>
+            <ColumnID>DiseaseKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="2aa9a61a-057a-4a63-b850-d05d1fe1e67a">
+        <DataType>WChar</DataType>
+        <DataSize>213</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="bf460447-0bb6-4dae-aca1-6a9af1910bb3">
+          <TableID>dbo_Dim_Disease</TableID>
+          <ColumnID>ICD10Label</ColumnID>
+        </Source>
+      </NameColumn>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="3c629858-b838-4594-a7ea-d56c8e6dbf6c">
+          <AttributeID>ICD10 Code</AttributeID>
+          <Name>ICD10 Code</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="2fc88bd6-969b-40a8-9488-fac1e67a89a8">
+          <AttributeID>Disease Name</AttributeID>
+          <Name>Disease Name</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="4310e6cf-faa6-4469-8ef5-8dcb0a819ddd">
+          <AttributeID>Disease Category</AttributeID>
+          <Name>Disease Category</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="854ca12d-0c97-490f-a1c9-e67a1409d10e">
+          <AttributeID>Severity Level</AttributeID>
+          <Name>Severity Level</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="515c60b5-70ff-410c-92fe-fffe29c5434f">
+          <AttributeID>Is Chronic</AttributeID>
+          <Name>Is Chronic</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="bee8cc51-8605-4725-a65f-a56004c309d9">
+      <ID>ICD10 Code</ID>
+      <Name>ICD10 Code</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="fec61aac-0f90-4634-b693-d4972cdef850">
+          <DataType>WChar</DataType>
+          <DataSize>10</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="335093d4-5932-4eac-8441-ed1e9efbbd4a">
+            <TableID>dbo_Dim_Disease</TableID>
+            <ColumnID>ICD10Code</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="fbd6c5ee-3070-476b-9425-7e73f87158cd">
+      <ID>Disease Name</ID>
+      <Name>Disease Name</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="49bc6641-d992-4765-9879-646dad477c21">
+          <DataType>WChar</DataType>
+          <DataSize>200</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="0065da92-e297-4cc4-ba50-646612857863">
+            <TableID>dbo_Dim_Disease</TableID>
+            <ColumnID>DiseaseName</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="257d22d4-7699-48a3-a0aa-7dc31fc49f7b">
+      <ID>Disease Category</ID>
+      <Name>Disease Category</Name>
+      <EstimatedCount>13</EstimatedCount>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="06e02751-5014-4fbf-bdeb-a3492a32c70e">
+          <DataType>WChar</DataType>
+          <DataSize>150</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="04ee3a5c-7788-47ef-9080-93cad5b3bbe1">
+            <TableID>dbo_Dim_Disease</TableID>
+            <ColumnID>DiseaseCategory</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="e1237d21-7589-4a82-a6fc-df909ea91686">
+      <ID>Severity Level</ID>
+      <Name>Severity Level</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ff705c0f-cf82-4dce-9158-05d8f08a191d">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="531fabfa-a995-4d23-b37c-18d5bd13ec5f">
+            <TableID>dbo_Dim_Disease</TableID>
+            <ColumnID>SeverityLevel</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="49f82508-b6a3-4454-a72b-083574f1ec73">
+      <ID>Is Chronic</ID>
+      <Name>Is Chronic</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="93f5f53b-b671-4bc2-8a6b-2ca72d40f9df">
+          <DataType>Boolean</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="671c2327-ac44-40df-a0e4-494223c2669b">
+            <TableID>dbo_Dim_Disease</TableID>
+            <ColumnID>IsChronic</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="87cd857a-3709-4d17-9783-f27cdaced9ab">
+      <ID>Hierarchy</ID>
+      <Name>Disease Hierarchy</Name>
+      <Levels>
+        <Level dwd:design-time-name="8fb02d21-a8c1-4274-ac56-392555f11230">
+          <ID>Disease Category</ID>
+          <Name>Disease Category</Name>
+          <SourceAttributeID>Disease Category</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="b4545236-6543-407b-beee-cd0e28ab04a4">
+          <ID>Severity Level</ID>
+          <Name>Severity Level</Name>
+          <SourceAttributeID>Severity Level</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="f5ae8f37-de61-41cd-8811-6387c6434bc5">
+          <ID>Disease Key</ID>
+          <Name>Disease Key</Name>
+          <SourceAttributeID>Disease Key</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>
