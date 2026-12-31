@@ -48,33 +48,41 @@ OLTP-база даних предметної області "Полікліні
 
 ---
 
+## Ключові результати та метрики
+
+| Етап | Компонент | Основні показники |
+| :--- | :--- | :--- |
+| **OLTP** | `Polyclinic_OLTP` | 8 таблиць у 3НФ, `CHECK`/`UNIQUE`/`FK`, 3 тригери (вкл. контроль абсолютних протипоказань), 6 функцій/процедур, покривні та фільтровані індекси. |
+| **Дані (10 років)** | `DataGeneration/` | **100 000** пацієнтів, **599 995** діагнозів, **1 199 988** призначень ліків, **0** порушень абсолютних протипоказань, сезонність (71,79 % у жовтні–березні), холодний пошук історії пацієнта — **6 мс** (30 мс з компіляцією). |
+| **DWH + ETL** | `Polyclinic_DWH` / `Polyclinic_ETL` | 6 вимірів (вкл. `Dim_Doctor` з **SCD Type 1 + Type 2**), 2 факти + агрегована вітрина (`48 484`), 7 типів трансформацій SSIS, усі 5 обов’язкових компонентів, `ETL_Watermark` (*append-only*), аудит. Повний прогін **1 799 983** рядків фактів — **75 с** (0 дублікатів при повторному запуску). |
+| **OLAP** | `Polyclinic_OLAP` | Режим `MOLAP`, 6 вимірів та ієрархій, 7+ типів мір (`Sum`, `Count`, `Min`/`Max`, `Average over time`, `Distinct Count`, Calculated), MDX (`YTD`, `PY`, `YoY %`, `RANK`, `TOPCOUNT`, 3M Moving Avg), 2 KPI, 3 партиції за роками, 27 агрегацій (**34 %** / **40 %**), 2 перспективи. `Process Full` — **11 с**, MDX-запити — **~1 с**. |
+| **Звіти** | `Polyclinic_Reports` | 5 основних звітів + 1 підзвіт (`Drill-down`, `Table`, `Matrix`, `Dashboard`, `Chart` — 4 типи діаграм), усі 5 типів параметрів, `Conditional Formatting`, `Interactive Sorting`, `Toggle`, `Document Map`, `Drillthrough`, `Page Breaks`, експорт PDF/Excel/Word, кешування на Report Server. |
+
+---
+
 ## Структура репозиторію
 
 ```text
 Kursova_NVBD_Variant_06/
 ├── README.md
-├── Documentation/                    # Проектна документація та діаграми
+├── Documentation/                        # Пояснювальна записка PDF
 ├── Database/
-│   ├── CREATE_DATABASE.sql           # Створення та налаштування БД Polyclinic_OLTP
-│   ├── CREATE_TABLES.sql             # Створення 8 таблиць у 3НФ
-│   ├── CREATE_CONSTRAINTS.sql        # Зовнішні ключі, UNIQUE, CHECK та індекси
-│   ├── CREATE_TRIGGERS.sql           # Тригери міжтабличних бізнес-правил
-│   └── CREATE_PROCEDURES.sql         # Користувацькі функції та збережені процедури
-├── DataGeneration/                   # Скрипти генерації 500 000+ записів 
-├── SSIS_Projects/                    # Проекти та пакети ETL 
-├── SSAS_Projects/                    # OLAP-куб та виміри 
-│   ├── Polyclinic_OLAP.sln           # Файл solution Visual Studio
-│   └── Polyclinic_OLAP/
-│       ├── Polyclinic_OLAP.dwproj    # Файл проєкту SSAS
-│       ├── Polyclinic_OLAP.database  # Конфігурація бази SSAS
-│       ├── Polyclinic DWH.ds         # Джерело даних (Data Source)
-│       ├── Polyclinic DWH.dsv        # Представлення джерела даних (DSV)
-│       ├── Polyclinic Cube.cube      # Багатовимірний куб
-│       ├── Polyclinic Cube.partitions # Партиції куба
-│       ├── Dim Clinical Status.dim   # Вимір клінічних статусів
-│       ├── Dim Date.dim              # Вимір часу/дат
-│       ├── Dim Disease.dim           # Вимір захворювань
-│       ├── Dim Doctor.dim            # Вимір лікарів
-│       ├── Dim Medicine.dim          # Вимір препаратів
-│       └── Dim Patient.dim           # Вимір пацієнтів
-└── SSRS_Projects/                    # Аналітичні звіти 
+│   ├── CREATE_DATABASE.sql               # Створення OLTP-бази Polyclinic_OLTP
+│   ├── CREATE_TABLES.sql                 # Створення 8 таблиць у 3НФ
+│   ├── CREATE_CONSTRAINTS.sql            # FK, UNIQUE, CHECK та індекси
+│   ├── CREATE_TRIGGERS.sql               # Тригери міжтабличних бізнес-правил
+│   ├── CREATE_PROCEDURES.sql             # Функції та збережені процедури
+│   └── CREATE_DWH.sql                    # Схема сховища Polyclinic_DWH та таблиці аудиту ETL
+├── DataGeneration/
+│   ├── 01_GENERATE_DICTIONARIES.sql      # Довідники (лікарі, хвороби МКХ-10, ліки, протипоказання)
+│   ├── 02_GENERATE_PATIENTS.sql          # Генерація 100 000 пацієнтів
+│   ├── 03_GENERATE_DIAGNOSES_AND_PRESCRIPTIONS.sql # 599 995 діагнозів і 1 199 988 призначень
+│   └── 04_VERIFY_AND_BACKUP.sql          # Верифікація, тести продуктивності та бекап
+├── SSIS_Projects/
+│   ├── InputCSV/                         # Зовнішні тестові CSV для ForEach Loop
+│   └── Polyclinic_ETL/                   # Master_ETL.dtsx, 01_Load_Dimensions.dtsx, 01_Load_Facts.dtsx
+├── SSAS_Projects/
+│   └── Polyclinic_OLAP/                  # DSV, 6 вимірів, куб Polyclinic Cube, MDX, KPI, перспективи
+└── SSRS_Projects/
+    └── Polyclinic_Reports/               # 5 звітів .rdl + Sub_PatientPrescriptions.rdl + Shared Data Source
+    
