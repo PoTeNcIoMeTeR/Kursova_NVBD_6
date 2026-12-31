@@ -85,4 +85,13 @@ Kursova_NVBD_Variant_06/
 │   └── Polyclinic_OLAP/                  # DSV, 6 вимірів, куб Polyclinic Cube, MDX, KPI, перспективи
 └── SSRS_Projects/
     └── Polyclinic_Reports/               # 5 звітів .rdl + Sub_PatientPrescriptions.rdl + Shared Data Source
-    
+   ``` 
+### Розроблені звіти
+
+| № | Файл звіту | Назва | Основні можливості та елементи |
+|---|---|---|---|
+| 1 | `Report1_DoctorsAndPatients.rdl` | Список лікарів та їх пацієнтів | Drill-down, Cascading, Boolean, Page Breaks, Drillthrough |
+| 2 | `Report2_PatientHistory.rdl` | Історія хвороби пацієнта | Table, Dropdown, Date Range, Interactive Sorting, Conditional Formatting, Totals, підзвіт `Sub_PatientPrescriptions.rdl` |
+| 3 | `Report3_DoctorWorkload.rdl` | Завантаженість лікарів по місяцях | Matrix, Dropdown, Multi-select, Document Map, теплова підсвітка |
+| 4 | `Report4_TreatmentEffectiveness.rdl` | Аналіз ефективності лікування | Dashboard, Gauge (`77,5 %` / `3,5 %`), Sparklines, Bar Chart (Топ-10 ліків) |
+| 5 | `Report5_DiseaseStatistics.rdl` | Статистика захворювань | Chart Report: Line, Column, Pie, Bar Chart, Multi-select, Boolean |
