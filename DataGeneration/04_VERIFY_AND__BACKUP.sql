@@ -55,6 +55,8 @@ WHERE c.SeverityType = N'Абсолютне'
   );
 
 /* Тестування продуктивності запитів (з увімкненою статистикою IO та часу) */
+CHECKPOINT;
+DBCC DROPCLEANBUFFERS;
 SET STATISTICS IO ON;
 SET STATISTICS TIME ON;
 
