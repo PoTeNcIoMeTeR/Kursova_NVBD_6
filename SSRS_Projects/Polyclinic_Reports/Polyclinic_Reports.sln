@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37710.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F14B399A-7131-4C87-9E4B-1186C45EF12D}") = "Polyclinic_Reports", "Polyclinic_Reports\Polyclinic_Reports.rptproj", "{4D0AFAA3-3D2B-4329-847F-03AA18900637}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Default = Debug|Default
+		DebugLocal|Default = DebugLocal|Default
+		Release|Default = Release|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4D0AFAA3-3D2B-4329-847F-03AA18900637}.Debug|Default.ActiveCfg = Debug
+		{4D0AFAA3-3D2B-4329-847F-03AA18900637}.Debug|Default.Build.0 = Debug
+		{4D0AFAA3-3D2B-4329-847F-03AA18900637}.Debug|Default.Deploy.0 = Debug
+		{4D0AFAA3-3D2B-4329-847F-03AA18900637}.DebugLocal|Default.ActiveCfg = DebugLocal
+		{4D0AFAA3-3D2B-4329-847F-03AA18900637}.DebugLocal|Default.Build.0 = DebugLocal
+		{4D0AFAA3-3D2B-4329-847F-03AA18900637}.Release|Default.ActiveCfg = Release
+		{4D0AFAA3-3D2B-4329-847F-03AA18900637}.Release|Default.Build.0 = Release
+		{4D0AFAA3-3D2B-4329-847F-03AA18900637}.Release|Default.Deploy.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {66173F32-86F9-441B-B407-6D65792B85BD}
+	EndGlobalSection
+EndGlobal
